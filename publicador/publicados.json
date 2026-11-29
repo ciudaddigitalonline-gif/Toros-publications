@@ -42,5 +42,12 @@
   "tipo": "STORY",
   "cuando": "2026-11-28T22:44-03:00",
   "estado": "vencido"
+ },
+ "extra-1300-29-11": {
+  "fecha": "2026-11-29T13:00",
+  "tipo": "STORY",
+  "cuando": "2026-11-29T13:04-03:00",
+  "media_id": "18417843040093876",
+  "estado": "publicado"
  }
 }
