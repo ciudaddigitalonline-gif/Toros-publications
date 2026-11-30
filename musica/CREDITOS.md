@@ -23,6 +23,7 @@
 | reel-sorteo-23-nov | 196.72 |
 | reel-lunes-30-nov | 15.74 |
 | reel-miercoles-2-dic | 86.56 |
+| reel-mitad-de-semana-2-dic (mismo audio que reel-miercoles-2-dic, recortado a 7,2 s) | 86.56 |
 | reel-viernes-4-dic | 129.84 |
 | reel-sabado-5-dic | 159.34 |
 | reel-domingo-6-dic | 228.2 |

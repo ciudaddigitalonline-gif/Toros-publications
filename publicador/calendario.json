@@ -172,11 +172,24 @@
   "via": "publicador"
  },
  {
+  "id": "reel-mitad-de-semana-2-dic",
+  "fecha": "2026-12-02T19:00",
+  "tipo": "REEL",
+  "archivo": "reel-mitad-de-semana-2-dic.mp4",
+  "caption": "Mitad de semana 🔥 ¿La Mexicana? Salsa guacamole, cebolla morada, tomate cherry y provolone. Simple o doble.\nLo mejor, con 10% a 30% OFF hoy en PedidosYa 📲\nAbrimos 19:30. Seguinos 👉 @toros.smash\nCompartilo con quien siempre dice \"¿pedimos algo?\" 🍔\n\n#lomejordebahia #lamejorburguerdebahia #lasmejoresdebahia #smashburger #torossmashburgers #hamburguesas\n\n🎵 \"Happy Bee - Surf\" Kevin MacLeod (incompetech.com) · CC BY 4.0"
+ },
+ {
   "id": "extra-2015-02-12",
   "fecha": "2026-12-02T20:15",
   "tipo": "STORY",
   "archivo": "story-pedila-combo-bacon-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-mitad-de-semana-2-dic",
+  "fecha": "2026-12-02T21:00",
+  "tipo": "STORY",
+  "archivo": "story-mitad-de-semana-2-dic-1080x1920.jpg"
  },
  {
   "id": "extra-1300-03-12",
