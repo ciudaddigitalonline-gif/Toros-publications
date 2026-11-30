@@ -12,6 +12,7 @@
 - Publicador propio por API (`publicador/publicar.py` + GitHub Actions cada 10 min, token `IG_TOKEN` de login de Facebook, cuenta @toros.smash id 17841408315307930 en el portfolio TYG LOGISTICA): publica solo las entradas con `"via": "publicador"`; la tarea diaria de Buffer debe saltearlas.
 - Desde el 27/11/2026 hay 3 stories extra por día abierto (13:00, 18:00, 20:15) que salen por el publicador propio: lunes "Arrancá la semana", miércoles "Mitad de semana", viernes "Llegó el finde", sábado "Finde de juntadas", viernes y domingo "Combo para compartir"; el resto de los días rotan "¿Qué pedís esta noche?", "Hoy abrimos 19:30", "Pedila en combo" y "Sumale papas".
 - TikTok queda manual (no está conectado en Buffer).
+- Reparto desde el 1/12/2026 (para no llegar al cupo de ninguna herramienta): **todas las stories** de Instagram salen por el publicador propio (`"via": "publicador"` en `calendario.json`); **Buffer solo reels y posts** de Instagram; **Metricool solo TikTok**. Rutinas que disparan el publicador: 13:02, 18:02, 19:33, 20:17, 20:33, 21:03 y 22:33. No cargar stories en Buffer.
 
 ## Contenido
 - Los días de la semana sí van ("Lunes, arrancá la semana con la que más te guste", "Sábado de juntadas: pedí un buen combo", "Viernes 🔥"). Lo que no va es atar una burger a un día como si solo estuviera ese día (nada de "Miércoles de Alemana", "Lunes de guacamole", "Viernes de cheddar"). Cualquier día se puede mostrar una, varias o todas. Motivo: si ese día una burger no tiene stock queda mal, o parece que fuera la única para pedir.
