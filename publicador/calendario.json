@@ -151,11 +151,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-01-1930",
+  "fecha": "2026-12-01T19:30",
+  "tipo": "STORY",
+  "archivo": "story-martes-1-dic-abrimos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-01-12",
   "fecha": "2026-12-01T20:15",
   "tipo": "STORY",
   "archivo": "story-sumale-papas-mexicana-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-01-2100",
+  "fecha": "2026-12-01T21:00",
+  "tipo": "STORY",
+  "archivo": "story-martes-1-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-01-2230",
+  "fecha": "2026-12-01T22:30",
+  "tipo": "STORY",
+  "archivo": "story-martes-1-dic-a-tiempo-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-02-12",
@@ -179,6 +203,14 @@
   "caption": "Mitad de semana 🔥 ¿La Mexicana? Salsa guacamole, cebolla morada, tomate cherry y provolone. Simple o doble.\nLo mejor, con 10% a 30% OFF hoy en PedidosYa 📲\nAbrimos 19:30. Seguinos 👉 @toros.smash\nCompartilo con quien siempre dice \"¿pedimos algo?\" 🍔\n\n#lomejordebahia #lamejorburguerdebahia #lasmejoresdebahia #smashburger #torossmashburgers #hamburguesas\n\n🎵 \"Happy Bee - Surf\" Kevin MacLeod (incompetech.com) · CC BY 4.0"
  },
  {
+  "id": "story-12-02-1930",
+  "fecha": "2026-12-02T19:30",
+  "tipo": "STORY",
+  "archivo": "story-miercoles-2-dic-abrimos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-02-12",
   "fecha": "2026-12-02T20:15",
   "tipo": "STORY",
@@ -186,10 +218,27 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-02-2030",
+  "fecha": "2026-12-02T20:30",
+  "tipo": "STORY",
+  "archivo": "story-sorteo-activo-2-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "story-mitad-de-semana-2-dic",
   "fecha": "2026-12-02T21:00",
   "tipo": "STORY",
-  "archivo": "story-mitad-de-semana-2-dic-1080x1920.jpg"
+  "archivo": "story-mitad-de-semana-2-dic-1080x1920.jpg",
+  "via": "publicador"
+ },
+ {
+  "id": "story-12-02-2230",
+  "fecha": "2026-12-02T22:30",
+  "tipo": "STORY",
+  "archivo": "story-miercoles-2-dic-a-tiempo-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-03-12",
@@ -206,11 +255,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-03-1930",
+  "fecha": "2026-12-03T19:30",
+  "tipo": "STORY",
+  "archivo": "story-jueves-3-dic-abrimos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-03-12",
   "fecha": "2026-12-03T20:15",
   "tipo": "STORY",
   "archivo": "story-sumale-papas-mexicana-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-03-2100",
+  "fecha": "2026-12-03T21:00",
+  "tipo": "STORY",
+  "archivo": "story-jueves-3-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-03-2230",
+  "fecha": "2026-12-03T22:30",
+  "tipo": "STORY",
+  "archivo": "story-jueves-3-dic-a-tiempo-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-04-12",
@@ -227,11 +300,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-04-1930",
+  "fecha": "2026-12-04T19:30",
+  "tipo": "STORY",
+  "archivo": "story-viernes-4-dic-abrimos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-04-12",
   "fecha": "2026-12-04T20:15",
   "tipo": "STORY",
   "archivo": "story-combo-para-compartir-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-04-2100",
+  "fecha": "2026-12-04T21:00",
+  "tipo": "STORY",
+  "archivo": "story-viernes-4-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-04-2230",
+  "fecha": "2026-12-04T22:30",
+  "tipo": "STORY",
+  "archivo": "story-viernes-4-dic-a-tiempo-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-05-12",
@@ -248,11 +345,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-05-1930",
+  "fecha": "2026-12-05T19:30",
+  "tipo": "STORY",
+  "archivo": "story-sabado-5-dic-abrimos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-05-12",
   "fecha": "2026-12-05T20:15",
   "tipo": "STORY",
   "archivo": "story-sumale-papas-mexicana-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-05-2100",
+  "fecha": "2026-12-05T21:00",
+  "tipo": "STORY",
+  "archivo": "story-sabado-5-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-05-2230",
+  "fecha": "2026-12-05T22:30",
+  "tipo": "STORY",
+  "archivo": "story-sabado-5-dic-a-tiempo-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-06-12",
@@ -269,11 +390,43 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-06-1930",
+  "fecha": "2026-12-06T19:30",
+  "tipo": "STORY",
+  "archivo": "story-domingo-6-dic-abrimos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-06-12",
   "fecha": "2026-12-06T20:15",
   "tipo": "STORY",
   "archivo": "story-combo-para-compartir-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-06-2030",
+  "fecha": "2026-12-06T20:30",
+  "tipo": "STORY",
+  "archivo": "story-sorteo-ultimo-dia-6-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-06-2100",
+  "fecha": "2026-12-06T21:00",
+  "tipo": "STORY",
+  "archivo": "story-domingo-6-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-06-2230",
+  "fecha": "2026-12-06T22:30",
+  "tipo": "STORY",
+  "archivo": "story-domingo-6-dic-a-tiempo-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-07-12",
@@ -290,11 +443,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-07-1930",
+  "fecha": "2026-12-07T19:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-plancha-on-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-07-12",
   "fecha": "2026-12-07T20:15",
   "tipo": "STORY",
   "archivo": "story-pedila-combo-bacon-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-07-2100",
+  "fecha": "2026-12-07T21:00",
+  "tipo": "STORY",
+  "archivo": "story-lunes-7-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-07-2230",
+  "fecha": "2026-12-07T22:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-ultimos-pedidos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-08-12",
@@ -311,11 +488,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-08-1930",
+  "fecha": "2026-12-08T19:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-abrimos-trio-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-08-12",
   "fecha": "2026-12-08T20:15",
   "tipo": "STORY",
   "archivo": "story-sumale-papas-mexicana-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-08-2100",
+  "fecha": "2026-12-08T21:00",
+  "tipo": "STORY",
+  "archivo": "story-martes-8-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-08-2230",
+  "fecha": "2026-12-08T22:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-a-tiempo-cheddar-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-09-12",
@@ -332,11 +533,43 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-09-1930",
+  "fecha": "2026-12-09T19:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-plancha-on-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-09-12",
   "fecha": "2026-12-09T20:15",
   "tipo": "STORY",
   "archivo": "story-pedila-combo-bacon-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-09-2030",
+  "fecha": "2026-12-09T20:30",
+  "tipo": "STORY",
+  "archivo": "story-sorteo-9-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-09-2100",
+  "fecha": "2026-12-09T21:00",
+  "tipo": "STORY",
+  "archivo": "story-miercoles-9-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-09-2230",
+  "fecha": "2026-12-09T22:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-ultimos-pedidos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-10-12",
@@ -353,11 +586,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-10-1930",
+  "fecha": "2026-12-10T19:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-abrimos-bacon-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-10-12",
   "fecha": "2026-12-10T20:15",
   "tipo": "STORY",
   "archivo": "story-sumale-papas-mexicana-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-10-2100",
+  "fecha": "2026-12-10T21:00",
+  "tipo": "STORY",
+  "archivo": "story-jueves-10-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-10-2230",
+  "fecha": "2026-12-10T22:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-a-tiempo-mexicana-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-11-12",
@@ -374,11 +631,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-11-1930",
+  "fecha": "2026-12-11T19:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-abrimos-trio-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-11-12",
   "fecha": "2026-12-11T20:15",
   "tipo": "STORY",
   "archivo": "story-combo-para-compartir-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-11-2100",
+  "fecha": "2026-12-11T21:00",
+  "tipo": "STORY",
+  "archivo": "story-viernes-11-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-11-2230",
+  "fecha": "2026-12-11T22:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-a-tiempo-mexicana-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-12-12",
@@ -395,11 +676,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-12-1930",
+  "fecha": "2026-12-12T19:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-abrimos-bacon-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-12-12",
   "fecha": "2026-12-12T20:15",
   "tipo": "STORY",
   "archivo": "story-sumale-papas-mexicana-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-12-2100",
+  "fecha": "2026-12-12T21:00",
+  "tipo": "STORY",
+  "archivo": "story-sabado-12-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-12-2230",
+  "fecha": "2026-12-12T22:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-a-tiempo-cheddar-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-13-12",
@@ -416,11 +721,43 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-13-1930",
+  "fecha": "2026-12-13T19:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-plancha-on-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-13-12",
   "fecha": "2026-12-13T20:15",
   "tipo": "STORY",
   "archivo": "story-combo-para-compartir-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-13-2030",
+  "fecha": "2026-12-13T20:30",
+  "tipo": "STORY",
+  "archivo": "story-sorteo-13-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-13-2100",
+  "fecha": "2026-12-13T21:00",
+  "tipo": "STORY",
+  "archivo": "story-domingo-13-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-13-2230",
+  "fecha": "2026-12-13T22:30",
+  "tipo": "STORY",
+  "archivo": "story-dic-ultimos-pedidos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-14-12",
@@ -437,11 +774,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-14-1930",
+  "fecha": "2026-12-14T19:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-plancha-on-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-14-12",
   "fecha": "2026-12-14T20:15",
   "tipo": "STORY",
   "archivo": "story-pedila-combo-bacon-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-14-2100",
+  "fecha": "2026-12-14T21:00",
+  "tipo": "STORY",
+  "archivo": "story-lunes-14-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-14-2230",
+  "fecha": "2026-12-14T22:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-a-tiempo-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-15-12",
@@ -458,11 +819,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-15-1930",
+  "fecha": "2026-12-15T19:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-ya-abrimos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-15-12",
   "fecha": "2026-12-15T20:15",
   "tipo": "STORY",
   "archivo": "story-sumale-papas-mexicana-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-15-2100",
+  "fecha": "2026-12-15T21:00",
+  "tipo": "STORY",
+  "archivo": "story-martes-15-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-15-2230",
+  "fecha": "2026-12-15T22:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-ultimos-pedidos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-16-12",
@@ -479,11 +864,43 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-16-1930",
+  "fecha": "2026-12-16T19:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-plancha-on-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-16-12",
   "fecha": "2026-12-16T20:15",
   "tipo": "STORY",
   "archivo": "story-pedila-combo-bacon-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-16-2030",
+  "fecha": "2026-12-16T20:30",
+  "tipo": "STORY",
+  "archivo": "story-sorteo-16-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-16-2100",
+  "fecha": "2026-12-16T21:00",
+  "tipo": "STORY",
+  "archivo": "story-miercoles-16-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-16-2230",
+  "fecha": "2026-12-16T22:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-a-tiempo-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-17-12",
@@ -500,11 +917,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-17-1930",
+  "fecha": "2026-12-17T19:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-ya-abrimos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-17-12",
   "fecha": "2026-12-17T20:15",
   "tipo": "STORY",
   "archivo": "story-sumale-papas-mexicana-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-17-2100",
+  "fecha": "2026-12-17T21:00",
+  "tipo": "STORY",
+  "archivo": "story-jueves-17-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-17-2230",
+  "fecha": "2026-12-17T22:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-ultimos-pedidos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-18-12",
@@ -521,11 +962,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-18-1930",
+  "fecha": "2026-12-18T19:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-plancha-on-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-18-12",
   "fecha": "2026-12-18T20:15",
   "tipo": "STORY",
   "archivo": "story-combo-para-compartir-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-18-2100",
+  "fecha": "2026-12-18T21:00",
+  "tipo": "STORY",
+  "archivo": "story-viernes-18-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-18-2230",
+  "fecha": "2026-12-18T22:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-a-tiempo-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-19-12",
@@ -542,11 +1007,35 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-19-1930",
+  "fecha": "2026-12-19T19:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-ya-abrimos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-19-12",
   "fecha": "2026-12-19T20:15",
   "tipo": "STORY",
   "archivo": "story-sumale-papas-mexicana-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-19-2100",
+  "fecha": "2026-12-19T21:00",
+  "tipo": "STORY",
+  "archivo": "story-sabado-19-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-19-2230",
+  "fecha": "2026-12-19T22:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-ultimos-pedidos-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-20-12",
@@ -563,11 +1052,43 @@
   "via": "publicador"
  },
  {
+  "id": "story-12-20-1930",
+  "fecha": "2026-12-20T19:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-plancha-on-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
   "id": "extra-2015-20-12",
   "fecha": "2026-12-20T20:15",
   "tipo": "STORY",
   "archivo": "story-combo-para-compartir-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-12-20-2030",
+  "fecha": "2026-12-20T20:30",
+  "tipo": "STORY",
+  "archivo": "story-sorteo-ultimo-dia-20-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-20-2100",
+  "fecha": "2026-12-20T21:00",
+  "tipo": "STORY",
+  "archivo": "story-domingo-20-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
+ },
+ {
+  "id": "story-12-20-2230",
+  "fecha": "2026-12-20T22:30",
+  "tipo": "STORY",
+  "archivo": "story-14-20-dic-a-tiempo-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
   "id": "extra-1300-21-12",
@@ -594,7 +1115,8 @@
   "id": "story-abrimos-21-dic",
   "fecha": "2026-12-21T19:30",
   "tipo": "STORY",
-  "archivo": "story-14-20-dic-plancha-on-1080x1920.jpg"
+  "archivo": "story-14-20-dic-plancha-on-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "extra-2015-21-12",
@@ -614,13 +1136,15 @@
   "id": "story-lunes-21-dic",
   "fecha": "2026-12-21T21:05",
   "tipo": "STORY",
-  "archivo": "story-lunes-21-dic-1080x1920.jpg"
+  "archivo": "story-lunes-21-dic-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "story-ultimos-21-dic",
   "fecha": "2026-12-21T22:30",
   "tipo": "STORY",
-  "archivo": "story-14-20-dic-a-tiempo-1080x1920.jpg"
+  "archivo": "story-14-20-dic-a-tiempo-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "extra-1300-22-12",
@@ -647,7 +1171,8 @@
   "id": "story-abrimos-22-dic",
   "fecha": "2026-12-22T19:30",
   "tipo": "STORY",
-  "archivo": "story-14-20-dic-ya-abrimos-1080x1920.jpg"
+  "archivo": "story-14-20-dic-ya-abrimos-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "extra-2015-22-12",
@@ -660,13 +1185,15 @@
   "id": "story-martes-22-dic",
   "fecha": "2026-12-22T21:00",
   "tipo": "STORY",
-  "archivo": "story-martes-22-dic-1080x1920.jpg"
+  "archivo": "story-martes-22-dic-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "story-ultimos-22-dic",
   "fecha": "2026-12-22T22:30",
   "tipo": "STORY",
-  "archivo": "story-14-20-dic-ultimos-pedidos-1080x1920.jpg"
+  "archivo": "story-14-20-dic-ultimos-pedidos-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "extra-1300-23-12",
@@ -693,7 +1220,8 @@
   "id": "story-abrimos-23-dic",
   "fecha": "2026-12-23T19:30",
   "tipo": "STORY",
-  "archivo": "story-14-20-dic-plancha-on-1080x1920.jpg"
+  "archivo": "story-14-20-dic-plancha-on-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "extra-2015-23-12",
@@ -706,19 +1234,22 @@
   "id": "story-sorteo-23-dic",
   "fecha": "2026-12-23T20:30",
   "tipo": "STORY",
-  "archivo": "story-sorteo-23-dic-1080x1920.jpg"
+  "archivo": "story-sorteo-23-dic-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "story-miercoles-23-dic",
   "fecha": "2026-12-23T21:00",
   "tipo": "STORY",
-  "archivo": "story-mexicana-23-dic-1080x1920.jpg"
+  "archivo": "story-mexicana-23-dic-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "story-cerrado-23-dic",
   "fecha": "2026-12-23T22:30",
   "tipo": "STORY",
-  "archivo": "story-cerrado-24-26-dic-1080x1920.jpg"
+  "archivo": "story-cerrado-24-26-dic-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "post-jueves-24-dic",
@@ -731,7 +1262,8 @@
   "id": "story-jueves-24-dic",
   "fecha": "2026-12-24T21:00",
   "tipo": "STORY",
-  "archivo": "story-jueves-24-dic-1080x1920.jpg"
+  "archivo": "story-jueves-24-dic-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "reel-viernes-25-dic",
@@ -744,13 +1276,15 @@
   "id": "story-viernes-25-dic",
   "fecha": "2026-12-25T21:00",
   "tipo": "STORY",
-  "archivo": "story-viernes-25-dic-1080x1920.jpg"
+  "archivo": "story-viernes-25-dic-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "story-cerrado-26-dic",
   "fecha": "2026-12-26T21:00",
   "tipo": "STORY",
-  "archivo": "story-cerrado-24-26-dic-1080x1920.jpg"
+  "archivo": "story-cerrado-24-26-dic-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "extra-1300-27-12",
@@ -777,7 +1311,8 @@
   "id": "story-abrimos-27-dic",
   "fecha": "2026-12-27T19:30",
   "tipo": "STORY",
-  "archivo": "story-14-20-dic-ya-abrimos-1080x1920.jpg"
+  "archivo": "story-14-20-dic-ya-abrimos-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "extra-2015-27-12",
@@ -790,19 +1325,22 @@
   "id": "story-sorteo-27-dic",
   "fecha": "2026-12-27T20:30",
   "tipo": "STORY",
-  "archivo": "story-sorteo-ultimo-dia-27-dic-1080x1920.jpg"
+  "archivo": "story-sorteo-ultimo-dia-27-dic-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "story-domingo-27-dic",
   "fecha": "2026-12-27T21:00",
   "tipo": "STORY",
-  "archivo": "story-gourmet-27-dic-1080x1920.jpg"
+  "archivo": "story-gourmet-27-dic-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "story-ultimos-27-dic",
   "fecha": "2026-12-27T22:30",
   "tipo": "STORY",
-  "archivo": "story-14-20-dic-ultimos-pedidos-1080x1920.jpg"
+  "archivo": "story-14-20-dic-ultimos-pedidos-1080x1920.jpg",
+  "via": "publicador"
  },
  {
   "id": "prueba-story",
