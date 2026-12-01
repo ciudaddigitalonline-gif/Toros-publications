@@ -69,3 +69,5 @@
 ### Tramos ya usados (segundos de inicio)
 | Reel | Inicio |
 |---|---|
+| reel-llego-el-finde-4-dic | 30 |
+| reel-sabado-de-juntadas-5-dic | 95 |
