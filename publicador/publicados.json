@@ -84,5 +84,12 @@
   "cuando": "2026-11-30T20:18-03:00",
   "media_id": "18097916282699494",
   "estado": "publicado"
+ },
+ "extra-1300-01-12": {
+  "fecha": "2026-12-01T13:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-01T13:04-03:00",
+  "media_id": "18661418359049342",
+  "estado": "publicado"
  }
 }
