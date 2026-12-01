@@ -57,3 +57,15 @@
 | reel-miercoles-23-dic → reel-mexicana-23-dic | 140.0 |
 | reel-viernes-25-dic | 205.0 |
 | reel-domingo-27-dic → reel-volvimos-27-dic | 222.0 |
+
+## Acid Jazz Restaurant (Heavy Groove) (`acid-jazz-restaurant.mp3`)
+- Autor: Alex Morgan (álbum "Jazz Cafe Coffee Shop Vol. 1")
+- Fuente: https://freemusicarchive.org/music/alex-morgan/jazz-cafe-coffee-shop-vol-1/acid-jazz-restaurant-heavy-groove/
+- Licencia: Creative Commons Attribution 4.0 (CC BY 4.0), verificada en la página del tema el 1/12/2026. Duración 3:15.
+- Elegida por el usuario para los Reels a partir de la semana del 14/12/2026 (después de lo ya programado).
+- Crédito en el caption:
+  `🎵 "Acid Jazz Restaurant" Alex Morgan (Free Music Archive) · CC BY 4.0`
+
+### Tramos ya usados (segundos de inicio)
+| Reel | Inicio |
+|---|---|

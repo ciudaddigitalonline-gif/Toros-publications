@@ -21,6 +21,7 @@
 ## Música de los Reels
 - Desde la semana del 14/12/2026 usar `musica/funky-chunk.mp3` ("Funky Chunk", Kevin MacLeod, CC BY 4.0) con su crédito en el caption.
 - `musica/happy-bee-surf.mp3` sigue aprobado para los tramos que le quedan libres.
+- Para los próximos Reels (lo nuevo que se arme desde ahora) usar `musica/acid-jazz-restaurant.mp3` ("Acid Jazz Restaurant", Alex Morgan, Free Music Archive, CC BY 4.0), elegida por el usuario, alternando con los otros temas para que no suene siempre igual. Lo ya programado no se cambia.
 - Ver `musica/CREDITOS.md` para la licencia, el crédito exacto de cada tema y los tramos ya usados; no repetir inicios dentro de un mismo tema.
 
 ## Sorteos
