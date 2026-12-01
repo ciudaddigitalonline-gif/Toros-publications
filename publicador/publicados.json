@@ -91,5 +91,12 @@
   "cuando": "2026-12-01T13:04-03:00",
   "media_id": "18661418359049342",
   "estado": "publicado"
+ },
+ "extra-1800-01-12": {
+  "fecha": "2026-12-01T18:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-01T18:03-03:00",
+  "media_id": "18052389422824589",
+  "estado": "publicado"
  }
 }
