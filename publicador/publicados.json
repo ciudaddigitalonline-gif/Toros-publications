@@ -161,5 +161,12 @@
   "cuando": "2026-12-02T20:34-03:00",
   "media_id": "17867596662694794",
   "estado": "publicado"
+ },
+ "story-mitad-de-semana-2-dic": {
+  "fecha": "2026-12-02T21:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-02T21:04-03:00",
+  "media_id": "18146379820625153",
+  "estado": "publicado"
  }
 }
