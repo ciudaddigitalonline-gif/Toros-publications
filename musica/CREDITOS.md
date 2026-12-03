@@ -71,3 +71,4 @@
 |---|---|
 | reel-llego-el-finde-4-dic | 30 |
 | reel-sabado-de-juntadas-5-dic | 95 |
+| reel-domingo-en-combo-6-dic | 160 |
