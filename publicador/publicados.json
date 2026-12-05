@@ -259,5 +259,19 @@
   "cuando": "2026-12-04T22:34-03:00",
   "media_id": "18122679881074261",
   "estado": "publicado"
+ },
+ "story-sabado-cerrado-1300-05-12": {
+  "fecha": "2026-12-05T13:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-05T13:03-03:00",
+  "media_id": "18142194916731099",
+  "estado": "publicado"
+ },
+ "story-volvemos-domingo-1300-05-12": {
+  "fecha": "2026-12-05T13:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-05T13:03-03:00",
+  "media_id": "18092298611704438",
+  "estado": "publicado"
  }
 }
