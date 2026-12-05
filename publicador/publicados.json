@@ -273,5 +273,19 @@
   "cuando": "2026-12-05T13:03-03:00",
   "media_id": "18092298611704438",
   "estado": "publicado"
+ },
+ "story-sabado-cerrado-1930-05-12": {
+  "fecha": "2026-12-05T19:30",
+  "tipo": "STORY",
+  "cuando": "2026-12-05T19:33-03:00",
+  "media_id": "17980402665177009",
+  "estado": "publicado"
+ },
+ "story-volvemos-domingo-1930-05-12": {
+  "fecha": "2026-12-05T19:30",
+  "tipo": "STORY",
+  "cuando": "2026-12-05T19:33-03:00",
+  "media_id": "18069581063512099",
+  "estado": "publicado"
  }
 }
