@@ -1,0 +1,40 @@
+name: Buscar etiquetas
+
+on:
+  # Baja las publicaciones de Instagram donde etiquetaron a @toros.smash
+  # (para reutilizar videos de clientes que dieron permiso).
+  workflow_dispatch:
+    inputs:
+      filtro:
+        description: "Parte del usuario que etiquetó (vacío = todos)"
+        required: false
+        default: ""
+      solo_videos:
+        description: "Bajar solo videos"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Buscar y bajar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          FILTRO: ${{ inputs.filtro }}
+          SOLO_VIDEOS: ${{ inputs.solo_videos && '1' || '' }}
+        run: python3 publicador/etiquetas.py
+
+      - name: Guardar los archivos
+        uses: actions/upload-artifact@v4
+        with:
+          name: etiquetas
+          path: etiquetas/
+          retention-days: 1
+          if-no-files-found: ignore
