@@ -444,6 +444,14 @@
   "via": "publicador"
  },
  {
+  "id": "story-seguinos-tiktok-07-12",
+  "fecha": "2026-12-07T18:00",
+  "tipo": "STORY",
+  "archivo": "story-seguinos-en-tiktok-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story semanal para llevar seguidores de Instagram a TikTok (@toros.smash.burgu)"
+ },
+ {
   "id": "reel-lunes-7-dic",
   "fecha": "2026-12-07T19:00",
   "tipo": "REEL",
@@ -839,6 +847,14 @@
   "via": "publicador"
  },
  {
+  "id": "story-seguinos-tiktok-14-12",
+  "fecha": "2026-12-14T18:00",
+  "tipo": "STORY",
+  "archivo": "story-seguinos-en-tiktok-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story semanal para llevar seguidores de Instagram a TikTok (@toros.smash.burgu)"
+ },
+ {
   "id": "reel-lunes-en-combo-14-dic",
   "fecha": "2026-12-14T19:00",
   "tipo": "REEL",
@@ -1196,6 +1212,14 @@
   "tipo": "STORY",
   "archivo": "story-hoy-abrimos-mexicana-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "story-seguinos-tiktok-21-12",
+  "fecha": "2026-12-21T18:00",
+  "tipo": "STORY",
+  "archivo": "story-seguinos-en-tiktok-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Story semanal para llevar seguidores de Instagram a TikTok (@toros.smash.burgu)"
  },
  {
   "id": "reel-lunes-21-dic",
