@@ -338,6 +338,22 @@
   "nota": "Story pasada de Buffer/Metricool al publicador propio"
  },
  {
+  "id": "story-sabado-cerrado-1300-05-12",
+  "fecha": "2026-12-05T13:00",
+  "tipo": "STORY",
+  "archivo": "story-sabado-cerrado-5-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Aviso: sábado 5/12 cerrado por fecha especial, volvemos el domingo 19:30"
+ },
+ {
+  "id": "story-sabado-cerrado-1930-05-12",
+  "fecha": "2026-12-05T19:30",
+  "tipo": "STORY",
+  "archivo": "story-sabado-cerrado-5-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Aviso: sábado 5/12 cerrado por fecha especial, volvemos el domingo 19:30"
+ },
+ {
   "id": "extra-1300-06-12",
   "fecha": "2026-12-06T13:00",
   "tipo": "STORY",
