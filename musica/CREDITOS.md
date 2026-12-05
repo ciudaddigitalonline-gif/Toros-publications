@@ -74,3 +74,9 @@
 | reel-llego-el-finde-4-dic | 30 |
 | reel-sabado-de-juntadas-5-dic | 95 |
 | reel-domingo-en-combo-6-dic | 160 |
+| reel-tiktok-maillard-7-dic (solo TikTok) | 60 |
+| reel-tiktok-sorteo-8-dic (solo TikTok) | 125 |
+
+
+## Versiones aceleradas para TikTok (5/12/2026)
+`tiktok-reel-*.mp4`: mismos Reels acelerados 1,2x (audio con atempo, mismo tono), ~7,2 s. Usan el mismo tramo de música que el Reel original.
