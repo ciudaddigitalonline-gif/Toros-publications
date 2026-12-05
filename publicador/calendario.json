@@ -346,12 +346,28 @@
   "nota": "Aviso: sábado 5/12 cerrado por fecha especial, volvemos el domingo 19:30"
  },
  {
+  "id": "story-volvemos-domingo-1300-05-12",
+  "fecha": "2026-12-05T13:00",
+  "tipo": "STORY",
+  "archivo": "story-volvemos-domingo-5-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Va justo después del aviso de cierre: volvemos el domingo con combos y descuentos"
+ },
+ {
   "id": "story-sabado-cerrado-1930-05-12",
   "fecha": "2026-12-05T19:30",
   "tipo": "STORY",
   "archivo": "story-sabado-cerrado-5-dic-1080x1920.jpg",
   "via": "publicador",
   "nota": "Aviso: sábado 5/12 cerrado por fecha especial, volvemos el domingo 19:30"
+ },
+ {
+  "id": "story-volvemos-domingo-1930-05-12",
+  "fecha": "2026-12-05T19:30",
+  "tipo": "STORY",
+  "archivo": "story-volvemos-domingo-5-dic-1080x1920.jpg",
+  "via": "publicador",
+  "nota": "Va justo después del aviso de cierre: volvemos el domingo con combos y descuentos"
  },
  {
   "id": "extra-1300-06-12",
