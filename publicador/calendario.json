@@ -506,6 +506,16 @@
   "via": "publicador"
  },
  {
+  "id": "reel-prueba-maillard-8-dic",
+  "fecha": "2026-12-08T13:00",
+  "tipo": "REEL",
+  "prueba": true,
+  "archivo": "reel-tiktok-maillard-7-dic.mp4",
+  "via": "publicador",
+  "caption": "¿Por qué una smash burger sabe distinto? 🔥 Es el efecto Maillard: la carne aplastada contra la plancha bien caliente se dora y forma esa costra llena de sabor.\nSmash burgers en Bahía Blanca · Abrimos 19:30 · PedidosYa 📲\nSeguinos 👉 @toros.smash\n\n#smashburger #hamburguesasbahiablanca #bahiablanca #lomejordebahia #efectomaillard\n\n🎵 \"Acid Jazz Restaurant\" Alex Morgan (Free Music Archive) · CC BY 4.0",
+  "nota": "Primer Reel de prueba (Trial Reel): solo para no seguidores; si rinde, Instagram lo pasa a seguidores"
+ },
+ {
   "id": "extra-1800-08-12",
   "fecha": "2026-12-08T18:00",
   "tipo": "STORY",
