@@ -569,6 +569,16 @@
   "via": "publicador"
  },
  {
+  "id": "reel-prueba-mitad-de-semana-9-dic",
+  "fecha": "2026-12-09T13:00",
+  "tipo": "REEL",
+  "prueba": true,
+  "archivo": "tiktok-reel-miercoles-9-dic.mp4",
+  "via": "publicador",
+  "caption": "Mitad de semana en Bahía Blanca 🔥 ¿Simple, doble o triple? Contanos cómo la pedís 👇\nSmash burgers con costra dorada · Abrimos 19:30 · 10% a 30% OFF en PedidosYa 📲\nSeguinos 👉 @toros.smash\n\n#smashburger #hamburguesasbahiablanca #bahiablanca #lomejordebahia #hamburguesas\n\n🎵 \"Happy Bee - Surf\" Kevin MacLeod (incompetech.com) · CC BY 4.0",
+  "nota": "Reel de prueba (solo no seguidores)"
+ },
+ {
   "id": "extra-1800-09-12",
   "fecha": "2026-12-09T18:00",
   "tipo": "STORY",
@@ -628,6 +638,16 @@
   "tipo": "STORY",
   "archivo": "story-que-pedis-gourmet-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "reel-prueba-bahia-10-dic",
+  "fecha": "2026-12-10T13:00",
+  "tipo": "REEL",
+  "prueba": true,
+  "archivo": "reel-prueba-bahia-10-dic.mp4",
+  "via": "publicador",
+  "caption": "Si sos de Bahía Blanca, tenés que probar esto 🐂🔥 Carne aplastada y crocante, cheddar fundido en cada capa. Simple, doble o triple.\nPedila en combo por PedidosYa 📲 Abrimos 19:30\nSeguinos 👉 @toros.smash y etiquetá a quien te tiene que invitar 🍔\n\n#smashburger #hamburguesasbahiablanca #bahiablanca #lomejordebahia #dondecomerenbahia\n\n🎵 \"Acid Jazz Restaurant\" Alex Morgan (Free Music Archive) · CC BY 4.0",
+  "nota": "Reel de prueba (solo no seguidores)"
  },
  {
   "id": "extra-1800-10-12",
@@ -734,6 +754,16 @@
   "tipo": "STORY",
   "archivo": "story-que-pedis-classic-1080x1920.jpg",
   "via": "publicador"
+ },
+ {
+  "id": "reel-prueba-juntadas-12-dic",
+  "fecha": "2026-12-12T13:00",
+  "tipo": "REEL",
+  "prueba": true,
+  "archivo": "tiktok-reel-sabado-12-dic.mp4",
+  "via": "publicador",
+  "caption": "Sábado de juntadas en Bahía Blanca 🍔 ¿Quién pide para todos? Etiquetalo 👇\nProbá La Alemana: bondiola de cerdo, chucrut y bacon. Pedila por PedidosYa 📲 Abrimos 19:30\nSeguinos 👉 @toros.smash\n\n#smashburger #hamburguesasbahiablanca #bahiablanca #lomejordebahia #hamburguesas\n\n🎵 \"Happy Bee - Surf\" Kevin MacLeod (incompetech.com) · CC BY 4.0",
+  "nota": "Reel de prueba (solo no seguidores)"
  },
  {
   "id": "extra-1800-12-12",
