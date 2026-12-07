@@ -137,7 +137,12 @@ def es_video(item):
 def crear_contenedor(ig_id, item):
     url = url_de(item)
     datos = {}
-    if item["tipo"] == "REEL":
+    if item["tipo"] == "REEL" and item.get("prueba"):
+        # Reel de prueba (Trial Reel): solo lo ven quienes no nos siguen; si rinde bien,
+        # Instagram lo comparte solo con los seguidores (SS_PERFORMANCE).
+        datos.update(media_type="REELS", video_url=url,
+                     trial_params=json.dumps({"graduation_strategy": "SS_PERFORMANCE"}))
+    elif item["tipo"] == "REEL":
         datos.update(media_type="REELS", video_url=url, share_to_feed="true")
     elif item["tipo"] == "STORY":
         datos["media_type"] = "STORIES"
