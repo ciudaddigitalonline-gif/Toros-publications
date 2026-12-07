@@ -75,6 +75,7 @@
 | reel-sabado-de-juntadas-5-dic | 95 |
 | reel-domingo-en-combo-6-dic | 160 |
 | reel-tiktok-maillard-7-dic (solo TikTok) | 60 |
+| reel-prueba-bahia-10-dic (Reel de prueba) | 0 |
 | reel-tiktok-sorteo-8-dic (solo TikTok) | 125 |
 
 
