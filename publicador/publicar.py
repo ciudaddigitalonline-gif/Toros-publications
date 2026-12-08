@@ -209,6 +209,13 @@ def main():
 
     if os.environ.get("SOLO_VERIFICAR"):
         cuenta()
+        if api() == API_FB:
+            try:
+                permisos = pedir("GET", "me/permissions").get("data", [])
+                for x in permisos:
+                    print(f"Permiso {x.get('permission')}: {x.get('status')}")
+            except ErrorApi as e:
+                print(f"(No se pudieron leer los permisos: {e})")
         print("Token OK. No se publicó nada.")
         return 0
 
