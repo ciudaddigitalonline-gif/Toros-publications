@@ -389,10 +389,10 @@
  "extra-1300-08-12": {
   "fecha": "2026-12-08T13:00",
   "tipo": "STORY",
-  "cuando": "2026-12-08T13:03-03:00",
+  "cuando": "2026-12-08T13:06-03:00",
   "estado": "error",
   "error": "400: (#10) Requires instagram_content_publish permission to manage the object",
-  "intentos": 1
+  "intentos": 2
  },
  "reel-prueba-maillard-8-dic": {
   "fecha": "2026-12-08T13:00",
