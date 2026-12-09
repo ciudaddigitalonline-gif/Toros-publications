@@ -431,9 +431,8 @@
  "story-12-08-2230": {
   "fecha": "2026-12-08T22:30",
   "tipo": "STORY",
-  "cuando": "2026-12-08T22:34-03:00",
-  "estado": "error",
-  "error": "400: Media ID is not available",
-  "intentos": 1
+  "cuando": "2026-12-08T22:35-03:00",
+  "media_id": "17923213938467861",
+  "estado": "publicado"
  }
 }
