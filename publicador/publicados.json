@@ -434,5 +434,19 @@
   "cuando": "2026-12-08T22:35-03:00",
   "media_id": "17923213938467861",
   "estado": "publicado"
+ },
+ "extra-1300-09-12": {
+  "fecha": "2026-12-09T13:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-09T13:03-03:00",
+  "media_id": "18018744944973306",
+  "estado": "publicado"
+ },
+ "reel-prueba-mitad-de-semana-9-dic": {
+  "fecha": "2026-12-09T13:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-09T13:03-03:00",
+  "media_id": "18111826952346381",
+  "estado": "publicado"
  }
 }
