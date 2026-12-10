@@ -490,5 +490,19 @@
   "cuando": "2026-12-09T22:34-03:00",
   "media_id": "17944809027395950",
   "estado": "publicado"
+ },
+ "extra-1300-10-12": {
+  "fecha": "2026-12-10T13:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-10T13:03-03:00",
+  "media_id": "18123101971785480",
+  "estado": "publicado"
+ },
+ "reel-prueba-bahia-10-dic": {
+  "fecha": "2026-12-10T13:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-10T13:03-03:00",
+  "media_id": "18144114838725640",
+  "estado": "publicado"
  }
 }
