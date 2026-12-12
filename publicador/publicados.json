@@ -581,5 +581,19 @@
   "cuando": "2026-12-11T22:34-03:00",
   "media_id": "17912601009600074",
   "estado": "publicado"
+ },
+ "extra-1300-12-12": {
+  "fecha": "2026-12-12T13:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-12T13:02-03:00",
+  "media_id": "18110787470212714",
+  "estado": "publicado"
+ },
+ "reel-prueba-juntadas-12-dic": {
+  "fecha": "2026-12-12T13:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-12T13:02-03:00",
+  "media_id": "18003646371108032",
+  "estado": "publicado"
  }
 }
