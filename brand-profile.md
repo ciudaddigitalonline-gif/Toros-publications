@@ -7,6 +7,9 @@ Lo marcado con **[A CONFIRMAR]** todavía no lo confirmó el equipo: no inventar
 
 ## Identity
 - **What it is (one sentence):** Hamburguesería de smash burgers de Bahía Blanca que trabaja de noche, con delivery por PedidosYa.
+- **Texto de identidad (dado por el equipo, 13/12/2026):** "el sabor y calidad de las burguer bahiense es la de Toro's Burguers"
+  - Versión para piezas (misma idea, con la ortografía y el nombre de la marca): **"El sabor y la calidad de la burger bahiense es Toro's."**
+  - Usarla como firma de marca: cierre de reels, bio, posts de presentación y piezas institucionales.
 - **Category:** Smash burgers / delivery nocturno.
 - **Founded / location:** Bahía Blanca, Argentina. Abre a las 19:30. Año de apertura [A CONFIRMAR].
 
@@ -14,6 +17,7 @@ Lo marcado con **[A CONFIRMAR]** todavía no lo confirmó el equipo: no inventar
 - **What's different:** Smash de verdad: la carne se aplasta contra la plancha bien caliente y forma una costra dorada (efecto Maillard). El resultado es una burger **jugosa y grande**, con cheddar fundido entre capas.
 - **Why believe it:** Se ve en las fotos y videos reales: la costra, el queso chorreando, simple, doble o triple. Siempre se muestra comida real, nunca hecha con IA.
 - **Point of view:**
+  0. Toro's es la burger de Bahía: el sabor y la calidad de la burger bahiense.
   1. Una smash bien hecha se nota en la costra: más costra, más sabor.
   2. La burger es para compartir: juntadas, finde, combo para dos.
   3. Cualquier día es bueno para una Toro's: el día de la semana es una excusa, no una regla.
