@@ -7,6 +7,8 @@ description: Escribir ganchos y guiones de Reels/TikToks cortos para Toro's Smas
 
 Objetivo: sumar seguidores **sin publicidad**. Lo que hasta ahora sumó fue pago; lo orgánico está en ~60–100 de alcance por día y los reels de prueba hechos solo con fotos llegaron a 2–3 personas. El gancho y el primer segundo son lo que hay que mejorar.
 
+Nuestra smash es **jugosa y grande**: nunca usar ganchos que hablen de medallón finito o que desprecien las hamburguesas grandes o gruesas.
+
 Respetar siempre CLAUDE.md: fotos reales, nada de comida con IA, días de la semana sí pero nunca una burger atada a un día, crédito de la música en el caption, La Alemana solo por PedidosYa sin descuento.
 
 ## 1. Reglas del primer segundo
@@ -23,7 +25,7 @@ Usar uno por reel. Variar el tipo entre pruebas, no solo las palabras.
 |---|---|
 | Local / Bahía | "La smash más pedida de Bahía" · "Si sos de Bahía y no la probaste…" · "Bahía Blanca, esto es para vos" |
 | Curiosidad | "Por qué la aplastamos contra la plancha" · "El secreto está en los primeros 30 segundos" · "Esto no lo hace cualquier hamburguesería" |
-| Contraste / opinión | "La hamburguesa gruesa está sobrevalorada" · "Medallón finito > medallón gordo. Y te lo demuestro" |
+| Promesa visual | "Mirá lo jugosa que es esta smash" · "Así se ve una smash de verdad" · "Contá las capas de cheddar" |
 | Proceso / ASMR | "Escuchá esto 🔊" · "Mirá cómo se forma la costra" · "De bolita de carne a esto" |
 | Pregunta directa | "¿Doble o triple?" · "¿Cheddar o bacon? Elegí una" · "¿Con quién la compartís?" |
 | POV / situación | "POV: es viernes y ya pediste" · "Cuando tu amigo dice 'pedimos algo?'" · "Lunes, arrancá la semana con esto" |

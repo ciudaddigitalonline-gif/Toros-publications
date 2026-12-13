@@ -17,6 +17,7 @@
 
 ## Contenido
 - Los días de la semana sí van ("Lunes, arrancá la semana con la que más te guste", "Sábado de juntadas: pedí un buen combo", "Viernes 🔥"). Lo que no va es atar una burger a un día como si solo estuviera ese día (nada de "Miércoles de Alemana", "Lunes de guacamole", "Viernes de cheddar"). Cualquier día se puede mostrar una, varias o todas. Motivo: si ese día una burger no tiene stock queda mal, o parece que fuera la única para pedir.
+- Nuestra smash es jugosa y grande: no decir que es finita ni comparar contra hamburguesas gruesas o grandes (nada de "la gruesa está sobrevalorada").
 - Usar siempre el día o el momento de la semana como gancho: arranque de semana, mitad de semana, fin de semana, día de juntada; y los combos: combo para compartir, combo con descuento.
 
 ## Música de los Reels
