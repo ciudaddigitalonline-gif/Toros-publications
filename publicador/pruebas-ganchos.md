@@ -15,5 +15,5 @@ Cuerpo: cheddar-stack → mexicana → bacon → classic → gourmet → cheddar
 | Fecha | id | Tipo de gancho | Texto del gancho | Alcance | Reprod. | Retención | Seguidores del día | Veredicto |
 |---|---|---|---|---|---|---|---|---|
 | 15/12 | reel-prueba-gancho-a-15-dic | Desafío | No la mires si tenés hambre | | | | | |
-| 16/12 | reel-prueba-gancho-b-16-dic | Contraste / opinión | La burger gruesa está sobrevalorada | | | | | |
+| 16/12 | reel-prueba-gancho-b-16-dic | Promesa visual | Mirá lo jugosa que es esta smash | | | | | |
 | 17/12 | reel-prueba-gancho-c-17-dic | Pregunta directa | ¿Cuál te pedís? Elegí una | | | | | |
