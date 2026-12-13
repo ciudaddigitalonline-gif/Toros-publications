@@ -18,3 +18,11 @@ Cuerpo: cheddar-stack → mexicana → bacon → classic → gourmet → cheddar
 | 16/12 | reel-prueba-gancho-b-16-dic | Promesa visual | Mirá lo jugosa que es esta smash | | | | | |
 | 17/12 | reel-prueba-gancho-c-17-dic | Pregunta directa | ¿Cuál te pedís? Elegí una | | | | | |
 | 18/12 | reel-prueba-gancho-d-18-dic | Local / Bahía | Si sos de Bahía y no la probaste… | | | | | |
+
+## Prueba #2 (19/12): cierre con firma de marca
+Mismo video, gancho y caption que reel-prueba-gancho-a-15-dic. Solo cambia el cierre: "El sabor y la calidad de la burger bahiense es Toro's" en lugar de "Seguinos para más" (último plano 2,6 s en vez de 1,9 s). Comparar contra el 15/12: retención, compartidos y seguidores.
+
+| Fecha | id | Cierre | Alcance | Reprod. | Retención | Compartidos | Seguidores del día | Veredicto |
+|---|---|---|---|---|---|---|---|---|
+| 15/12 | reel-prueba-gancho-a-15-dic | Seguinos para más | | | | | | |
+| 19/12 | reel-prueba-firma-19-dic | Firma de marca | | | | | | |

@@ -77,7 +77,7 @@
 | reel-tiktok-maillard-7-dic (solo TikTok) | 60 |
 | reel-prueba-bahia-10-dic (Reel de prueba) | 0 |
 | reel-tiktok-sorteo-8-dic (solo TikTok) | 125 |
-| reel-prueba-gancho-a/b/c/d (15–18/12, prueba A/B: mismo tramo a propósito) | 145 |
+| reel-prueba-gancho-a/b/c/d y reel-prueba-firma (15–19/12, prueba A/B: mismo tramo a propósito) | 145 |
 
 
 ## Versiones aceleradas para TikTok (5/12/2026)
