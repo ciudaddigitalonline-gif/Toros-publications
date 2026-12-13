@@ -9,7 +9,7 @@ Objetivo: sumar seguidores **sin publicidad**. Lo que hasta ahora sumó fue pago
 
 Nuestra smash es **jugosa y grande**: nunca usar ganchos que hablen de medallón finito o que desprecien las hamburguesas grandes o gruesas.
 
-Leer también `brand-profile.md` (raíz del repo). Mientras no se confirme si se puede nombrar la ciudad en pantalla, los ganchos de tipo "Local / Bahía" van en el caption, no en la imagen.
+Leer también `brand-profile.md` (raíz del repo). Los ganchos de tipo "Local / Bahía" pueden ir en pantalla: nombrar Bahía en el video está permitido.
 
 Respetar siempre CLAUDE.md: fotos reales, nada de comida con IA, días de la semana sí pero nunca una burger atada a un día, crédito de la música en el caption, La Alemana solo por PedidosYa sin descuento.
 
