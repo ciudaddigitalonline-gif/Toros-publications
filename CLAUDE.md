@@ -26,5 +26,11 @@
 - Para los próximos Reels (lo nuevo que se arme desde ahora) usar `musica/acid-jazz-restaurant.mp3` ("Acid Jazz Restaurant", Alex Morgan, Free Music Archive, CC BY 4.0), elegida por el usuario, alternando con los otros temas para que no suene siempre igual. Lo ya programado no se cambia.
 - Ver `musica/CREDITOS.md` para la licencia, el crédito exacto de cada tema y los tramos ya usados; no repetir inicios dentro de un mismo tema.
 
+## Skills de Social Media Skills
+- Las 106 skills del paquete Social Media Skills (MIT, social-media-skills/skills) están en `.claude/skills/`. Usarlas como guía de estrategia y escritura.
+- Donde digan que se publica con WoopSocial, publicar según el reparto de este archivo (publicador propio, Buffer, Metricool).
+- Las skills de generación con IA (nano-banana, flux, veo-3, kling, runway, luma, heygen, synthesia, ai-video, ai-image-editing, etc.) no se usan para mostrar comida: siempre fotos y videos reales.
+- Antes de un gancho o reel nuevo, leer también `.claude/skills/ganchos-reels/SKILL.md` (reglas propias de Toro's).
+
 ## Sorteos
 - El ganador lo gestiona el equipo por WhatsApp: no recordarlo ni anunciarlo.
