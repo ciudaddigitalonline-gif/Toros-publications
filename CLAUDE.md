@@ -15,6 +15,11 @@
 - TikTok queda manual (no está conectado en Buffer).
 - Reparto desde el 1/12/2026 (para no llegar al cupo de ninguna herramienta): **todas las stories** de Instagram salen por el publicador propio (`"via": "publicador"` en `calendario.json`); **Buffer solo reels y posts** de Instagram; **Metricool solo TikTok**. Rutinas que disparan el publicador: 13:02, 18:02, 19:33, 20:17, 20:33, 21:03 y 22:33. No cargar stories en Buffer.
 
+## Cuando algo no sale
+- Antes de decir que algo no se puede, buscar y probar otras vías: otra herramienta o conector, otra forma de armarlo, otra fuente, o pedir un dato puntual. Ejemplo: el plugin Social Media Skills no se podía instalar desde la app y se instaló copiando sus skills al proyecto.
+- Solo si todas fallan, decirlo explicando qué se probó y qué falta.
+- Esto no incluye esquivar bloqueos de permisos o de seguridad: esos se le avisan al usuario para que decida.
+
 ## Contenido
 - Los días de la semana sí van ("Lunes, arrancá la semana con la que más te guste", "Sábado de juntadas: pedí un buen combo", "Viernes 🔥"). Lo que no va es atar una burger a un día como si solo estuviera ese día (nada de "Miércoles de Alemana", "Lunes de guacamole", "Viernes de cheddar"). Cualquier día se puede mostrar una, varias o todas. Motivo: si ese día una burger no tiene stock queda mal, o parece que fuera la única para pedir.
 - Nuestra smash es jugosa y grande: no decir que es finita ni comparar contra hamburguesas gruesas o grandes (nada de "la gruesa está sobrevalorada").
@@ -30,6 +35,7 @@
 - Las 106 skills del paquete Social Media Skills (MIT, social-media-skills/skills) están en `.claude/skills/`. Usarlas como guía de estrategia y escritura.
 - Donde digan que se publica con WoopSocial, publicar según el reparto de este archivo (publicador propio, Buffer, Metricool).
 - Las skills de generación con IA (nano-banana, flux, veo-3, kling, runway, luma, heygen, synthesia, ai-video, ai-image-editing, etc.) no se usan para mostrar comida: siempre fotos y videos reales.
+- La ficha de marca está en `brand-profile.md` (raíz del repo): las skills la leen antes de escribir.
 - Antes de un gancho o reel nuevo, leer también `.claude/skills/ganchos-reels/SKILL.md` (reglas propias de Toro's).
 
 ## Sorteos
