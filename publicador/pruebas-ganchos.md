@@ -19,10 +19,10 @@ Cuerpo: cheddar-stack → mexicana → bacon → classic → gourmet → cheddar
 | 17/12 | reel-prueba-gancho-c-17-dic | Pregunta directa | ¿Cuál te pedís? Elegí una | | | | | |
 | 18/12 | reel-prueba-gancho-d-18-dic | Local / Bahía | Si sos de Bahía y no la probaste… | | | | | |
 
-## Prueba #2 (19/12): cierre con firma de marca
-Mismo video, gancho y caption que reel-prueba-gancho-a-15-dic. Cambia el cierre: recuadro "El sabor y la calidad de la burger bahiense es Toro's" visible desde el segundo 2,5 (cuando se va el gancho) hasta el final, arriba de la burger, en lugar de "Seguinos para más" al final (último plano 2,6 s en vez de 1,9 s). Comparar contra el 15/12: retención, compartidos y seguidores.
+## Cambio del 13/12: firma en todos los reels de prueba
+Por pedido del equipo, los 4 reels de prueba (15–18/12) cierran con la placa de firma de marca desde el segundo 2,5 (ya no "Seguinos para más"). La comparación firma vs. "Seguinos para más" quedó sin efecto.
 
-| Fecha | id | Cierre | Alcance | Reprod. | Retención | Compartidos | Seguidores del día | Veredicto |
+## Prueba #2 (19/12): gancho POV / sábado
+| Fecha | id | Tipo de gancho | Texto del gancho | Alcance | Reprod. | Retención | Seguidores del día | Veredicto |
 |---|---|---|---|---|---|---|---|---|
-| 15/12 | reel-prueba-gancho-a-15-dic | Seguinos para más | | | | | | |
-| 19/12 | reel-prueba-firma-19-dic | Firma de marca | | | | | | |
+| 19/12 | reel-prueba-firma-19-dic | POV / sábado | POV: es sábado y ya pediste | | | | | |
