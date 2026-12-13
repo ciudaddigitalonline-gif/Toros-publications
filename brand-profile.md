@@ -108,7 +108,7 @@ Lo marcado con **[A CONFIRMAR]** todavía no lo confirmó el equipo: no inventar
 - **Compliance / legal:** Bases de sorteo con la aclaración de Instagram y "solo Bahía Blanca".
 - **Competitor rules:** No nombrar ni comparar con otras hamburgueserías.
 - **Sensitivity:** Fechas especiales y cierres se comunican con respeto (ej. "conmemoramos una fecha especial").
-- **City name on screen:** [A CONFIRMAR] La skill vieja dice no nombrar la ciudad en las piezas. Hasta confirmarlo: "Bahía" en caption y hashtags sí, en la imagen o el video no.
+- **City name on screen:** Sí se puede poner "Bahía" o "Bahía Blanca" en la imagen o el video (confirmado el 13/12/2026). Reemplaza la regla vieja de no nombrar la ciudad.
 
 ## Show, don't tell: example posts
 - **Loves:**
