@@ -6,7 +6,7 @@ Fuente de verdad para todas las skills de `.claude/skills/`. Si algo choca con `
 Lo marcado con **[A CONFIRMAR]** todavía no lo confirmó el equipo: no inventarlo.
 
 ## Identity
-- **What it is (one sentence):** Hamburguesería de smash burgers de Bahía Blanca que trabaja de noche, con delivery por PedidosYa y Rappi.
+- **What it is (one sentence):** Hamburguesería de smash burgers de Bahía Blanca que trabaja de noche, con delivery por PedidosYa.
 - **Category:** Smash burgers / delivery nocturno.
 - **Founded / location:** Bahía Blanca, Argentina. Abre a las 19:30. Año de apertura [A CONFIRMAR].
 
@@ -78,7 +78,7 @@ Lo marcado con **[A CONFIRMAR]** todavía no lo confirmó el equipo: no inventar
 - **Primary CTA:** "Pedila en combo por PedidosYa 📲 Abrimos 19:30".
 - **Secondary CTAs:** "Seguinos 👉 @toros.smash", etiquetar a un amigo, mandarlo por mensaje y comentar cuál pedís.
 - **Offers:**
-  - De 10% a 30% de descuento en PedidosYa según el día. La Alemana no tiene descuento y se vende solo por PedidosYa: en sus piezas no nombrar Rappi.
+  - De 10% a 30% de descuento en PedidosYa según el día. La Alemana no tiene descuento.
   - Sorteo semanal de un combo para dos. Siempre lleva "Participan solo personas de Bahía Blanca" y "Sorteo no patrocinado ni asociado a Instagram". El ganador lo maneja el equipo por WhatsApp.
 - **Hard-sell rules:** Primero el antojo, después el precio. Nada de "¡COMPRÁ YA!".
 
@@ -104,7 +104,7 @@ Lo marcado con **[A CONFIRMAR]** todavía no lo confirmó el equipo: no inventar
   - Plantillas en Canva. Ver `toros-instagram-contenido` y `design-and-templates`.
 
 ## Guardrails
-- **Banned words/topics:** Uber Eats. Rappi en piezas de La Alemana. Medallón "finito". Burgers atadas a un día. Política, fútbol y banderas (sacar banderas y logos de terceros de las fotos).
+- **Banned words/topics:** Uber Eats y Rappi (se pide solo por PedidosYa). Medallón "finito". Burgers atadas a un día. Política, fútbol y banderas (sacar banderas y logos de terceros de las fotos).
 - **Compliance / legal:** Bases de sorteo con la aclaración de Instagram y "solo Bahía Blanca".
 - **Competitor rules:** No nombrar ni comparar con otras hamburgueserías.
 - **Sensitivity:** Fechas especiales y cierres se comunican con respeto (ej. "conmemoramos una fecha especial").
