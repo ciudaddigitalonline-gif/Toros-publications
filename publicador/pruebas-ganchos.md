@@ -9,7 +9,7 @@ Ver `.claude/skills/ganchos-reels/SKILL.md` para el método.
 | 10/12 | reel-prueba-bahia-10-dic | Local / Bahía | Bahía | 3 | 5 | – | 0 | Sin distribución (fotomontaje) |
 | 12/12 | reel-prueba-juntadas-12-dic | POV / día | Finde de juntadas | – | – | – | – | Medir |
 
-## Prueba A/B #1 (15–17/12): mismo cuerpo, 3 ganchos
+## Prueba A/B #1 (15–18/12): mismo cuerpo, 4 ganchos
 Cuerpo: cheddar-stack → mexicana → bacon → classic → gourmet → cheddar-stack, 8 s, Acid Jazz desde 145 s, CTA "Seguinos para más". Medir cada una a las 72 h.
 
 | Fecha | id | Tipo de gancho | Texto del gancho | Alcance | Reprod. | Retención | Seguidores del día | Veredicto |
@@ -17,3 +17,4 @@ Cuerpo: cheddar-stack → mexicana → bacon → classic → gourmet → cheddar
 | 15/12 | reel-prueba-gancho-a-15-dic | Desafío | No la mires si tenés hambre | | | | | |
 | 16/12 | reel-prueba-gancho-b-16-dic | Promesa visual | Mirá lo jugosa que es esta smash | | | | | |
 | 17/12 | reel-prueba-gancho-c-17-dic | Pregunta directa | ¿Cuál te pedís? Elegí una | | | | | |
+| 18/12 | reel-prueba-gancho-d-18-dic | Local / Bahía | Si sos de Bahía y no la probaste… | | | | | |
