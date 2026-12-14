@@ -78,6 +78,11 @@ def anterior(hoy):
 def main():
     lista = json.loads(LISTA.read_text())
     ig_id = cuenta()
+    try:
+        permisos = pedir("GET", "me/permissions").get("data", [])
+        print("Permisos del token: " + ", ".join(f"{x['permission']}={x.get('status')}" for x in permisos))
+    except ErrorApi as e:
+        print(f"(No se pudieron leer los permisos: {e})")
     ahora = datetime.now(timezone.utc)
     hoy = ahora.astimezone(BAHIA).strftime("%Y-%m-%d")
     DATOS.mkdir(parents=True, exist_ok=True)
