@@ -1,0 +1,26 @@
+name: Ver perfil
+
+on:
+  # Muestra la bio, el nombre, el link y la grilla de @toros.smash (datos públicos).
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  perfil:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leer perfil
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 publicador/perfil.py
+      - name: Guardar imágenes
+        uses: actions/upload-artifact@v4
+        with:
+          name: perfil
+          path: perfil/
+          retention-days: 1
+          if-no-files-found: ignore
