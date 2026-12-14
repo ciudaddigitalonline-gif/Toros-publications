@@ -1,0 +1,45 @@
+{
+ "_ayuda": "Seguidores y publicaciones por fecha. fuente=buscador: dato que muestra el buscador (puede tener días o semanas de atraso). fuente=api: dato oficial de Instagram.",
+ "2026-12-14": {
+  "salvaje.burger": {
+   "seguidores": 43000,
+   "publicaciones": 1012,
+   "fuente": "buscador"
+  },
+  "rustico_bb": {
+   "seguidores": 20698,
+   "publicaciones": 184,
+   "fuente": "buscador"
+  },
+  "cdhbahiablanca": {
+   "seguidores": 13000,
+   "publicaciones": 69,
+   "fuente": "buscador"
+  },
+  "happen_burgerjoint": {
+   "seguidores": 9735,
+   "publicaciones": 348,
+   "fuente": "buscador"
+  },
+  "juicy.sburger": {
+   "seguidores": 5638,
+   "publicaciones": 25,
+   "fuente": "buscador"
+  },
+  "danas.burgers": {
+   "seguidores": 1199,
+   "publicaciones": 8,
+   "fuente": "buscador"
+  },
+  "grasa___": {
+   "seguidores": 28000,
+   "publicaciones": 13,
+   "fuente": "buscador"
+  },
+  "toros.smash": {
+   "seguidores": 787,
+   "publicaciones": 42,
+   "fuente": "api (13/12)"
+  }
+ }
+}
