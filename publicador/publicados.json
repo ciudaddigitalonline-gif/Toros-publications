@@ -686,5 +686,19 @@
   "cuando": "2026-12-14T13:03-03:00",
   "media_id": "17994683124082685",
   "estado": "publicado"
+ },
+ "extra-1800-14-12": {
+  "fecha": "2026-12-14T18:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-14T18:03-03:00",
+  "media_id": "18117303842158712",
+  "estado": "publicado"
+ },
+ "story-seguinos-tiktok-14-12": {
+  "fecha": "2026-12-14T18:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-14T18:03-03:00",
+  "media_id": "18200648335395975",
+  "estado": "publicado"
  }
 }
