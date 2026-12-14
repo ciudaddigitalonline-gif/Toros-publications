@@ -11,10 +11,11 @@ Comparado con: sin foto anterior (primera medición)
 ## No disponibles (no existen, son personales o cambiaron de nombre)
 
 - @toros.smash
-- @grasa__
+- @salvaje.burger
+- @rustico_bb
+- @cdhbahiablanca
+- @happen_burgerjoint
+- @juicy.sburger
+- @danas.burgers
+- @grasa___
 - @austinsdiner
-- @deananddennys
-- @johnjohnburger
-- @mostazaarg
-- @smashburger
-- @shakeshack
