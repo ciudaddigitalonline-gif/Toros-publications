@@ -3,8 +3,8 @@ name: Medir referentes
 on:
   # Mide cuentas de Instagram de referencia (seguidores, ritmo, formatos, lo que más rinde)
   # y guarda la foto en datos/referentes/. Solo datos públicos de cuentas de empresa.
-  schedule:
-    - cron: "17 11 * * 1"   # lunes 8:17 de Bahía Blanca
+  # Solo a mano: la app del token todavía no tiene permiso de Meta para leer otras cuentas
+  # (error #10). Las métricas de competidores salen de Metricool.
   workflow_dispatch:
 
 permissions:
