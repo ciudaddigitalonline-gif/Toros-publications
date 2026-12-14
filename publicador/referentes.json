@@ -1,13 +1,41 @@
 {
  "_ayuda": "Cuentas que mide el workflow 'Medir referentes'. Solo funcionan cuentas de empresa o creador. grupo: propia, bahia, argentina, afuera. Para sumar una, agregá {\"usuario\": \"...\", \"grupo\": \"...\"}.",
  "cuentas": [
-  {"usuario": "toros.smash", "grupo": "propia"},
-  {"usuario": "grasa__", "grupo": "argentina"},
-  {"usuario": "austinsdiner", "grupo": "argentina"},
-  {"usuario": "deananddennys", "grupo": "argentina"},
-  {"usuario": "johnjohnburger", "grupo": "argentina"},
-  {"usuario": "mostazaarg", "grupo": "argentina"},
-  {"usuario": "smashburger", "grupo": "afuera"},
-  {"usuario": "shakeshack", "grupo": "afuera"}
+  {
+   "usuario": "toros.smash",
+   "grupo": "propia"
+  },
+  {
+   "usuario": "salvaje.burger",
+   "grupo": "bahia"
+  },
+  {
+   "usuario": "rustico_bb",
+   "grupo": "bahia"
+  },
+  {
+   "usuario": "cdhbahiablanca",
+   "grupo": "bahia"
+  },
+  {
+   "usuario": "happen_burgerjoint",
+   "grupo": "bahia"
+  },
+  {
+   "usuario": "juicy.sburger",
+   "grupo": "bahia"
+  },
+  {
+   "usuario": "danas.burgers",
+   "grupo": "bahia"
+  },
+  {
+   "usuario": "grasa___",
+   "grupo": "argentina"
+  },
+  {
+   "usuario": "austinsdiner",
+   "grupo": "argentina"
+  }
  ]
 }
