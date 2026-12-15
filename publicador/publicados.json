@@ -721,5 +721,75 @@
   "cuando": "2026-12-14T21:04-03:00",
   "media_id": "18088019825385038",
   "estado": "publicado"
+ },
+ "story-menu-1-portada-14-12": {
+  "fecha": "2026-12-14T21:05",
+  "tipo": "STORY",
+  "cuando": "2026-12-14T22:35-03:00",
+  "media_id": "17873347935662488",
+  "estado": "publicado"
+ },
+ "story-menu-2-classic-14-12": {
+  "fecha": "2026-12-14T21:06",
+  "tipo": "STORY",
+  "cuando": "2026-12-14T22:35-03:00",
+  "media_id": "18652512916018796",
+  "estado": "publicado"
+ },
+ "story-menu-3-gourmet-14-12": {
+  "fecha": "2026-12-14T21:07",
+  "tipo": "STORY",
+  "cuando": "2026-12-14T22:35-03:00",
+  "media_id": "18100738874225873",
+  "estado": "publicado"
+ },
+ "story-menu-4-triple-cheddar-14-12": {
+  "fecha": "2026-12-14T21:08",
+  "tipo": "STORY",
+  "cuando": "2026-12-14T22:35-03:00",
+  "media_id": "18126592510941000",
+  "estado": "publicado"
+ },
+ "story-menu-5-bacon-triple-14-12": {
+  "fecha": "2026-12-14T21:09",
+  "tipo": "STORY",
+  "cuando": "2026-12-14T22:35-03:00",
+  "media_id": "18185354995433446",
+  "estado": "publicado"
+ },
+ "story-menu-6-mexicana-14-12": {
+  "fecha": "2026-12-14T21:10",
+  "tipo": "STORY",
+  "cuando": "2026-12-14T22:35-03:00",
+  "media_id": "17974634499195984",
+  "estado": "publicado"
+ },
+ "story-menu-7-criolla-14-12": {
+  "fecha": "2026-12-14T21:11",
+  "tipo": "STORY",
+  "cuando": "2026-12-14T22:35-03:00",
+  "media_id": "18032605220877826",
+  "estado": "publicado"
+ },
+ "story-menu-8-alemana-14-12": {
+  "fecha": "2026-12-14T21:12",
+  "tipo": "STORY",
+  "cuando": "2026-12-14T22:35-03:00",
+  "media_id": "18200700448395942",
+  "estado": "publicado"
+ },
+ "story-menu-9-pedila-ya-14-12": {
+  "fecha": "2026-12-14T21:13",
+  "tipo": "STORY",
+  "cuando": "2026-12-14T22:35-03:00",
+  "media_id": "18137400007750379",
+  "estado": "publicado"
+ },
+ "story-12-14-2230": {
+  "fecha": "2026-12-14T22:30",
+  "tipo": "STORY",
+  "cuando": "2026-12-14T22:35-03:00",
+  "media_id": "17932833144184957",
+  "estado": "publicado"
  }
 }
