@@ -34,3 +34,16 @@ Video de corte generado con Wan 2.2 (Hugging Face, gratis), manos con guantes de
 |---|---|---|---|---|---|---|---|---|
 | 16/12 | reel-prueba-corte-cheddar-16-dic | Promesa visual | Mirá lo que pasa cuando la cortamos | | | | | |
 | 17/12 | reel-prueba-3-medallones-17-dic | Número | 3 medallones. Mirá cómo chorrea | | | | | |
+
+## Prueba #4 (21–27/12, local cerrado): un reel de prueba por día para sumar seguidores
+Video IA desde foto real, cierre "Esta semana descansamos · Volvemos el 28 · Seguinos · Promos solo para seguidores". 21:00.
+
+| Fecha | id | Burger | Texto del gancho | Alcance | Reprod. | Retención | Seguidores del día | Veredicto |
+|---|---|---|---|---|---|---|---|---|
+| 21/12 | reel-prueba-vuelta-21-dic | cheddar | Guardá este antojo para el lunes 28 | | | | | |
+| 22/12 | reel-prueba-vuelta-22-dic | mexicana | Si sos de Bahía, mirá esto | | | | | |
+| 23/12 | reel-prueba-vuelta-23-dic | bacon | 3 medallones y bacon crocante | | | | | |
+| 24/12 | reel-prueba-vuelta-24-dic | gourmet | La que más vas a extrañar | | | | | |
+| 25/12 | reel-prueba-vuelta-25-dic | classic | Feliz Navidad 🎄 volvemos el 28 | | | | | |
+| 26/12 | reel-prueba-vuelta-26-dic | alemana | Contá los días hasta el 28 | | | | | |
+| 27/12 | reel-prueba-vuelta-27-dic | criolla | Mañana volvemos. ¿Cuál pedís primero? | | | | | |

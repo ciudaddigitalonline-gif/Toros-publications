@@ -16,7 +16,7 @@
 - Reparto desde el 1/12/2026 (para no llegar al cupo de ninguna herramienta): **todas las stories** de Instagram salen por el publicador propio (`"via": "publicador"` en `calendario.json`); **Buffer solo reels y posts** de Instagram; **Metricool solo TikTok**. Rutinas que disparan el publicador: 13:02, 18:02, 19:33, 20:17, 20:33, 21:03 y 22:33. No cargar stories en Buffer.
 
 ## Cierre 21 al 27/12/2026
-- El local cierra del lunes 21 al domingo 27/12 y vuelve el lunes 28 a las 19:30. No programar nada esos días en ninguna herramienta (tampoco desde los borradores de Metricool). Lo que estaba quedó en `publicador/pausado-21-27-dic.json`, en borradores de Buffer y en borradores de TikTok en Metricool. El sorteo pasó al 28/12 (cierra el domingo 3/1 a las 23:59).
+- El local cierra del lunes 21 al domingo 27/12 y vuelve el lunes 28 a las 19:30. Esos días solo salen los reels de prueba "reel-prueba-vuelta-*" (21:00, publicador) para sumar seguidores: dicen "volvemos el 28 con promos exclusivas para seguidores" sin detalles (la promo y cómo se comunica la maneja el usuario). Nada más en ninguna herramienta (tampoco desde los borradores de Metricool). Lo que estaba quedó en `publicador/pausado-21-27-dic.json`, en borradores de Buffer y en borradores de TikTok en Metricool. El sorteo pasó al 28/12 (cierra el domingo 3/1 a las 23:59).
 
 ## Cuando algo no sale
 - Buscar siempre primero una opción gratuita (pedido del usuario, 15/12/2026). Ejemplo: video con IA desde Hugging Face (espacio Wan 2.2, token gratis ya guardado en el entorno) en vez de APIs pagas.
