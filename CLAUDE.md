@@ -25,7 +25,10 @@
 - Esto no incluye esquivar bloqueos de permisos o de seguridad: esos se le avisan al usuario para que decida.
 
 ## Contenido
-- Los días de la semana sí van ("Lunes, arrancá la semana con la que más te guste", "Sábado de juntadas: pedí un buen combo", "Viernes 🔥"). Lo que no va es atar una burger a un día como si solo estuviera ese día (nada de "Miércoles de Alemana", "Lunes de guacamole", "Viernes de cheddar"). Cualquier día se puede mostrar una, varias o todas. Motivo: si ese día una burger no tiene stock queda mal, o parece que fuera la única para pedir.
+- Días de la semana y burgers (aclarado por el usuario 15/12/2026): lo único que no va es que parezca que un día tiene una burger asignada, como un menú fijo semanal. Motivo: si ese día no hay stock queda mal, o parece que es la única para pedir.
+  - No va: "Miércoles de Alemana", "Viernes de cheddar", "Los jueves, Gourmet", ni una grilla donde cada día de la semana sale siempre la misma burger.
+  - Sí va (el día marca el momento y la burger es una sugerencia): "Mitad de semana, puro cheddar 🧀 Elegí la tuya", "Jueves de antojo 🔥 ¿Ya probaste la Gourmet?", "Sábado de juntadas: ¿sumás la Alemana al combo?", "Llegó el finde: más queso, más bacon". Cualquier día se puede mostrar una, varias o todas.
+  - No ser más estricto que esto: no frenar piezas ni sacar nombres de burgers solo porque aparecen junto a un día.
 - Nuestra smash es jugosa y grande: no decir que es finita ni comparar contra hamburguesas gruesas o grandes (nada de "la gruesa está sobrevalorada").
 - Se pide solo por PedidosYa: no nombrar Rappi ni Uber Eats en ninguna pieza ni caption (desde 13/12/2026; reemplaza lo que diga la skill toros-instagram-contenido).
 - Se puede nombrar Bahía o Bahía Blanca en la imagen o el video (confirmado 13/12/2026); esto reemplaza la regla vieja de la skill toros-instagram-contenido que decía no nombrar la ciudad en las piezas.

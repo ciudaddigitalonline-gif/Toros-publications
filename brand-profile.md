@@ -23,7 +23,7 @@ Lo marcado con **[A CONFIRMAR]** todavía no lo confirmó el equipo: no inventar
   3. Cualquier día es bueno para una Toro's: el día de la semana es una excusa, no una regla.
 - **Won't say:**
   - Que el medallón es finito, ni nada contra las hamburguesas grandes o gruesas. La nuestra es jugosa y grande.
-  - Que una burger es "la del miércoles" o "la del viernes": nunca atar una burger a un día.
+  - Que un día tiene una burger asignada ("la del miércoles", "Viernes de cheddar"). Mostrar una burger un día con el día como gancho sí va ("Jueves de antojo 🔥 ¿Ya probaste la Gourmet?"); ver CLAUDE.md.
   - Comparaciones con otras hamburgueserías con nombre.
 
 ## Audience
@@ -55,7 +55,7 @@ Lo marcado con **[A CONFIRMAR]** todavía no lo confirmó el equipo: no inventar
   - "La mejor del mundo", "artesanal premium", "experiencia gastronómica", "deliciosa" a secas.
   - "Medallón finito".
   - "Uber Eats".
-  - Burgers atadas a un día ("Miércoles de…", "Viernes de cheddar").
+  - Días con burger asignada ("Miércoles de…", "Viernes de cheddar"). Una burger sugerida un día sí va.
 - **How we handle hard things:**
   - Si un día cerramos, lo avisamos claro y con buena onda ("Volvemos el domingo…").
   - Si falta stock de algo, no se promete. Nunca se nombra a un ganador de sorteo.
@@ -108,7 +108,7 @@ Lo marcado con **[A CONFIRMAR]** todavía no lo confirmó el equipo: no inventar
   - Plantillas en Canva. Ver `toros-instagram-contenido` y `design-and-templates`.
 
 ## Guardrails
-- **Banned words/topics:** Uber Eats y Rappi (se pide solo por PedidosYa). Medallón "finito". Burgers atadas a un día. Política, fútbol y banderas (sacar banderas y logos de terceros de las fotos).
+- **Banned words/topics:** Uber Eats y Rappi (se pide solo por PedidosYa). Medallón "finito". Días con burger asignada ("Viernes de cheddar"; una burger sugerida un día sí va). Política, fútbol y banderas (sacar banderas y logos de terceros de las fotos).
 - **Compliance / legal:** Bases de sorteo con la aclaración de Instagram y "solo Bahía Blanca".
 - **Competitor rules:** No nombrar ni comparar con otras hamburgueserías.
 - **Sensitivity:** Fechas especiales y cierres se comunican con respeto (ej. "conmemoramos una fecha especial").
