@@ -13,4 +13,4 @@
 - Reel B: `variante_b.sh clip.mp4 clip-b.mp4` (primer plano del queso estirándose, cámara lenta 0,7x) y después `armar_reel.sh clip-b.mp4 ...` con otro gancho y otro inicio de música.
 - Días abiertos: cierre con firma de marca (CARD por defecto). Semana cerrada 21–27/12: `CARD=publicador/video-ia/cierre`.
 - TikTok: versión 1,2x (`setpts=PTS/1.2`, `atempo=1.2`) programada en Metricool a la misma hora, con `isAigc: true`.
-- Acciones para variar entre clips: corte al medio con cuchillo; mano con guante levantando la tapa y el queso estirándose; mitades separadas con las manos; presión suave que hace chorrear el jugo (siempre carne marrón, sin rosado).
+- Acciones permitidas (la burger siempre ENTERA, sin cortar ni abrir: la IA inventa el interior y queda irreal, ver 15/12): acercamiento lento de cámara o leve giro alrededor; queso derretido cayendo lento por el costado; humo/vapor suave; mano con guante negro que apoya o levanta la burger entera; salsa que cae por arriba. Prohibido: cuchillo, cortar al medio, separar mitades, levantar la tapa.
