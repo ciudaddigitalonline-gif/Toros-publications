@@ -78,8 +78,8 @@
 | reel-prueba-bahia-10-dic (Reel de prueba) | 0 |
 | reel-tiktok-sorteo-8-dic (solo TikTok) | 125 |
 | reel-prueba-gancho-a/b/c/d y reel-prueba-firma (15–19/12, prueba A/B: mismo tramo a propósito) | 145 |
-| reel-prueba-corte-cheddar-22-dic (Reel de prueba) | 110 |
-| reel-prueba-3-medallones-23-dic (Reel de prueba) | 175 |
+| reel-prueba-corte-cheddar-16-dic (Reel de prueba) | 110 |
+| reel-prueba-3-medallones-17-dic (Reel de prueba) | 175 |
 
 
 ## Versiones aceleradas para TikTok (5/12/2026)
