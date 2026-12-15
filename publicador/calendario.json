@@ -1649,7 +1649,7 @@
  },
  {
   "id": "reel-prueba-corte-cheddar-16-dic",
-  "fecha": "2026-12-16T22:00",
+  "fecha": "2026-12-16T21:00",
   "tipo": "REEL",
   "prueba": true,
   "archivo": "reel-prueba-corte-cheddar-16-dic.mp4",
@@ -1659,7 +1659,7 @@
  },
  {
   "id": "reel-prueba-3-medallones-17-dic",
-  "fecha": "2026-12-17T22:00",
+  "fecha": "2026-12-17T21:00",
   "tipo": "REEL",
   "prueba": true,
   "archivo": "reel-prueba-3-medallones-17-dic.mp4",

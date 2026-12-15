@@ -28,7 +28,7 @@ Por pedido del equipo, los 4 reels de prueba (15–18/12) cierran con la placa d
 | 19/12 | reel-prueba-firma-19-dic | POV / sábado | POV: es sábado y ya pediste | | | | | |
 
 ## Prueba #3 (16–17/12): primeros reels con video (generado con IA desde fotos reales)
-Video de corte generado con Wan 2.2 (Hugging Face, gratis), manos con guantes de nitrilo negro y carne corregida a marrón (sin rosado), a partir de `fotos/cheddar-stack.jpg` y `fotos/mexicana-close.jpg`; 5 s de corte + cámara lenta + firma, 8,5 s, Acid Jazz. Publicados a las 22:00 (el 14/12 los reels de 22 h rindieron más que los de 16 h). Sirve para ver si el video (aunque sea IA) rompe el techo de 2–3 de alcance de los fotomontajes.
+Video de corte generado con Wan 2.2 (Hugging Face, gratis), manos con guantes de nitrilo negro y carne corregida a marrón (sin rosado), a partir de `fotos/cheddar-stack.jpg` y `fotos/mexicana-close.jpg`; 5 s de corte + cámara lenta + firma, 8,5 s, Acid Jazz. Publicados a las 21:00 (el 14/12 los reels de 22 h rindieron más que los de 16 h). Sirve para ver si el video (aunque sea IA) rompe el techo de 2–3 de alcance de los fotomontajes.
 
 | Fecha | id | Tipo de gancho | Texto del gancho | Alcance | Reprod. | Retención | Seguidores del día | Veredicto |
 |---|---|---|---|---|---|---|---|---|
