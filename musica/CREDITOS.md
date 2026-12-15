@@ -87,6 +87,16 @@
 | reel-prueba-vuelta-25-dic (Reel de prueba, semana cerrada) | 185 |
 | reel-prueba-vuelta-26-dic (Reel de prueba, semana cerrada) | 102 |
 | reel-prueba-vuelta-27-dic (Reel de prueba, semana cerrada) | 118 |
+| reel-prueba-ia-18-dic-2100 (Reel de prueba) | 5 |
+| reel-prueba-ia-19-dic-2100 (Reel de prueba) | 20 |
+| reel-prueba-ia-20-dic-2100 (Reel de prueba) | 35 |
+| reel-prueba-ia-21-dic-1300 (Reel de prueba) | 50 |
+| reel-prueba-ia-22-dic-1300 (Reel de prueba) | 65 |
+| reel-prueba-ia-23-dic-1300 (Reel de prueba) | 70 |
+| reel-prueba-ia-24-dic-1300 (Reel de prueba) | 85 |
+| reel-prueba-ia-25-dic-1300 (Reel de prueba) | 90 |
+| reel-prueba-ia-26-dic-1300 (Reel de prueba) | 105 |
+| reel-prueba-ia-27-dic-1300 (Reel de prueba) | 115 |
 
 
 ## Versiones aceleradas para TikTok (5/12/2026)
