@@ -26,3 +26,11 @@ Por pedido del equipo, los 4 reels de prueba (15–18/12) cierran con la placa d
 | Fecha | id | Tipo de gancho | Texto del gancho | Alcance | Reprod. | Retención | Seguidores del día | Veredicto |
 |---|---|---|---|---|---|---|---|---|
 | 19/12 | reel-prueba-firma-19-dic | POV / sábado | POV: es sábado y ya pediste | | | | | |
+
+## Prueba #3 (22–23/12): primeros reels con video (generado con IA desde fotos reales)
+Video de corte generado con Wan 2.2 (Hugging Face, gratis) a partir de `fotos/cheddar-stack.jpg` y `fotos/mexicana-close.jpg`; 5 s de corte + cámara lenta + firma, 8,5 s, Acid Jazz. Publicados a las 22:00 (el 14/12 los reels de 22 h rindieron más que los de 16 h). Sirve para ver si el video (aunque sea IA) rompe el techo de 2–3 de alcance de los fotomontajes.
+
+| Fecha | id | Tipo de gancho | Texto del gancho | Alcance | Reprod. | Retención | Seguidores del día | Veredicto |
+|---|---|---|---|---|---|---|---|---|
+| 22/12 | reel-prueba-corte-cheddar-22-dic | Promesa visual | Mirá lo que pasa cuando la cortamos | | | | | |
+| 23/12 | reel-prueba-3-medallones-23-dic | Número | 3 medallones. Mirá cómo chorrea | | | | | |

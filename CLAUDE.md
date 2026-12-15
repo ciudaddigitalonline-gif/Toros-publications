@@ -3,7 +3,7 @@
 ## Herramienta de diseño
 - **Usar siempre Canva** (conector de claude.ai) para armar posts, stories y Reels: plantillas, animaciones, texto animado y exportación en MP4/JPG.
 - Si el conector de Canva no aparece en la sesión, avisarle al usuario que lo conecte en https://claude.ai/customize/connectors y abra una sesión nueva, en vez de armar las piezas por otro medio sin avisar.
-- Trabajar sobre las fotos reales de las burgers. No usar comida generada con IA; activar la etiqueta de IA solo si una pieza es realmente generada por IA y el usuario lo confirma.
+- Trabajar sobre las fotos reales de las burgers. No usar comida generada con IA desde cero. Desde el 15/12/2026 el usuario pidió videos realistas con IA: se permiten solo animando una foto real de nuestra burger (image-to-video), con la línea "🎬 Video hecho con IA a partir de foto real de nuestra burger." en el caption (la API no permite activar la etiqueta de IA).
 
 ## Publicación en Instagram
 - Desde el 24/11/2026 Instagram se publica con **Buffer** (conector de claude.ai, plan gratis: máximo 10 publicaciones programadas en total). Org 6b052ea172614cc37034f55b, canal Instagram toros.smash 6b052f7e8541f09ecb854433. Metricool ya no publica Instagram (sin cupo); sus publicaciones de diciembre quedaron en borrador y sirven de fuente de contenido.
@@ -16,6 +16,7 @@
 - Reparto desde el 1/12/2026 (para no llegar al cupo de ninguna herramienta): **todas las stories** de Instagram salen por el publicador propio (`"via": "publicador"` en `calendario.json`); **Buffer solo reels y posts** de Instagram; **Metricool solo TikTok**. Rutinas que disparan el publicador: 13:02, 18:02, 19:33, 20:17, 20:33, 21:03 y 22:33. No cargar stories en Buffer.
 
 ## Cuando algo no sale
+- Buscar siempre primero una opción gratuita (pedido del usuario, 15/12/2026). Ejemplo: video con IA desde Hugging Face (espacio Wan 2.2, token gratis ya guardado en el entorno) en vez de APIs pagas.
 - Antes de decir que algo no se puede, buscar y probar otras vías: otra herramienta o conector, otra forma de armarlo, otra fuente, o pedir un dato puntual. Ejemplo: el plugin Social Media Skills no se podía instalar desde la app y se instaló copiando sus skills al proyecto.
 - Solo si todas fallan, decirlo explicando qué se probó y qué falta.
 - Esto no incluye esquivar bloqueos de permisos o de seguridad: esos se le avisan al usuario para que decida.
