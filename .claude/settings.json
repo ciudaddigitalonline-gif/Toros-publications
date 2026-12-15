@@ -10,7 +10,21 @@
       "mcp__Buffer__upload_asset",
       "Bash(gh api -X POST repos/ciudaddigitalonline-gif/toros-publications/actions/workflows/publicar-instagram.yml/dispatches *)",
       "mcp__Canva",
-      "mcp__github"
+      "mcp__github",
+      "mcp__Buffer__list_posts",
+      "mcp__Buffer__get_post",
+      "mcp__Buffer__get_account",
+      "mcp__Buffer__list_channels",
+      "mcp__Metricool_Social_Media_Management__getScheduledPosts",
+      "mcp__Metricool_Social_Media_Management__getAnalyticsDataByMetrics",
+      "mcp__Google_Drive__search_files",
+      "mcp__claude-code-remote__send_later",
+      "Bash(ffmpeg *)",
+      "Bash(ffprobe *)",
+      "Bash(python3 *)",
+      "Bash(git *)",
+      "Bash(gh api *)",
+      "Bash(curl *)"
     ]
   },
   "hooks": {
