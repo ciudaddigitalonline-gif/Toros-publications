@@ -80,6 +80,13 @@
 | reel-prueba-gancho-a/b/c/d y reel-prueba-firma (15–19/12, prueba A/B: mismo tramo a propósito) | 145 |
 | reel-prueba-corte-cheddar-16-dic (Reel de prueba) | 110 |
 | reel-prueba-3-medallones-17-dic (Reel de prueba) | 175 |
+| reel-prueba-vuelta-21-dic (Reel de prueba, semana cerrada) | 15 |
+| reel-prueba-vuelta-22-dic (Reel de prueba, semana cerrada) | 45 |
+| reel-prueba-vuelta-23-dic (Reel de prueba, semana cerrada) | 80 |
+| reel-prueba-vuelta-24-dic (Reel de prueba, semana cerrada) | 135 |
+| reel-prueba-vuelta-25-dic (Reel de prueba, semana cerrada) | 185 |
+| reel-prueba-vuelta-26-dic (Reel de prueba, semana cerrada) | 102 |
+| reel-prueba-vuelta-27-dic (Reel de prueba, semana cerrada) | 118 |
 
 
 ## Versiones aceleradas para TikTok (5/12/2026)
