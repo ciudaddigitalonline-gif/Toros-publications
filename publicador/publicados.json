@@ -791,5 +791,19 @@
   "cuando": "2026-12-14T22:35-03:00",
   "media_id": "17932833144184957",
   "estado": "publicado"
+ },
+ "extra-1300-15-12": {
+  "fecha": "2026-12-15T13:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-15T13:03-03:00",
+  "media_id": "18083606180746058",
+  "estado": "publicado"
+ },
+ "reel-prueba-gancho-a-15-dic": {
+  "fecha": "2026-12-15T13:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-15T13:03-03:00",
+  "media_id": "18025242197736256",
+  "estado": "publicado"
  }
 }
