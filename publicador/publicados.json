@@ -882,5 +882,19 @@
   "cuando": "2026-12-16T20:34-03:00",
   "media_id": "18103697468430423",
   "estado": "publicado"
+ },
+ "story-12-16-2100": {
+  "fecha": "2026-12-16T21:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-16T21:04-03:00",
+  "media_id": "17906522100681029",
+  "estado": "publicado"
+ },
+ "reel-prueba-corte-cheddar-16-dic": {
+  "fecha": "2026-12-16T21:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-16T21:04-03:00",
+  "media_id": "18397494700231796",
+  "estado": "publicado"
  }
 }
