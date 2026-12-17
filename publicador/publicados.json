@@ -903,5 +903,19 @@
   "cuando": "2026-12-16T22:34-03:00",
   "media_id": "18400928236165582",
   "estado": "publicado"
+ },
+ "extra-1300-17-12": {
+  "fecha": "2026-12-17T13:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-17T13:03-03:00",
+  "media_id": "18124758751998054",
+  "estado": "publicado"
+ },
+ "reel-prueba-gancho-c-17-dic": {
+  "fecha": "2026-12-17T13:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-17T13:03-03:00",
+  "media_id": "18138709324668786",
+  "estado": "publicado"
  }
 }
