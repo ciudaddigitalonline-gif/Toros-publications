@@ -1015,5 +1015,19 @@
   "cuando": "2026-12-18T22:34-03:00",
   "media_id": "18016479282002720",
   "estado": "publicado"
+ },
+ "extra-1300-19-12": {
+  "fecha": "2026-12-19T13:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-19T13:03-03:00",
+  "media_id": "18033036053867030",
+  "estado": "publicado"
+ },
+ "reel-prueba-firma-19-dic": {
+  "fecha": "2026-12-19T13:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-19T13:03-03:00",
+  "media_id": "17964028446317975",
+  "estado": "publicado"
  }
 }
