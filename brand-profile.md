@@ -11,7 +11,7 @@ Lo marcado con **[A CONFIRMAR]** todavía no lo confirmó el equipo: no inventar
   - Versión para piezas (misma idea, con la ortografía y el nombre de la marca): **"El sabor y la calidad de la burger bahiense es Toro's."**
   - Usarla como firma de marca: cierre de reels, bio, posts de presentación y piezas institucionales.
 - **Category:** Smash burgers / delivery nocturno.
-- **Founded / location:** Bahía Blanca, Argentina. Abre a las 19:30. Año de apertura [A CONFIRMAR].
+- **Founded / location:** Bahía Blanca, Argentina. Abre a las 20:00 (desde 19/12/2026). Año de apertura [A CONFIRMAR].
 
 ## Positioning
 - **What's different:** Smash de verdad: la carne se aplasta contra la plancha bien caliente y forma una costra dorada (efecto Maillard). El resultado es una burger **jugosa y grande**, con cheddar fundido entre capas.
@@ -79,7 +79,7 @@ Lo marcado con **[A CONFIRMAR]** todavía no lo confirmó el equipo: no inventar
   - No mostrar empleados en pantalla.
 
 ## Offers & CTAs
-- **Primary CTA:** "Pedila en combo por PedidosYa 📲 Abrimos 19:30".
+- **Primary CTA:** "Pedila en combo por PedidosYa 📲 Abrimos 20:00".
 - **Secondary CTAs:** "Seguinos 👉 @toros.smash", etiquetar a un amigo, mandarlo por mensaje y comentar cuál pedís.
 - **Offers:**
   - De 10% a 30% de descuento en PedidosYa según el día. La Alemana no tiene descuento.

@@ -40,7 +40,7 @@ Evitar: "¡Hola!", "Nuevo en Toro's", nombre de la marca al principio, ganchos q
 ## 3. Estructura del Reel (6–9 s)
 1. **0–1 s**: gancho visual + texto (sección 1).
 2. **1–5 s**: la promesa cumplida: 2–4 tomas cortas (≤1,2 s cada una) que muestren lo que dijo el gancho.
-3. **5–8 s**: remate con la burger completa + CTA corto en pantalla: "Seguinos para más 🍔" o "Pedila hoy · 19:30" (no los dos).
+3. **5–8 s**: remate con la burger completa + CTA corto en pantalla: "Seguinos para más 🍔" o "Pedila hoy · 20:00" (no los dos).
 4. Último frame parecido al primero para el loop.
 
 Video real de cocina rinde mucho más que fotomontaje. Si hay clips nuevos del equipo (Drive), priorizarlos siempre.
