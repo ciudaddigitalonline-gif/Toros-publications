@@ -994,5 +994,19 @@
   "cuando": "2026-12-18T20:18-03:00",
   "media_id": "18130750810898122",
   "estado": "publicado"
+ },
+ "story-12-18-2100": {
+  "fecha": "2026-12-18T21:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-18T21:04-03:00",
+  "media_id": "18120400067238605",
+  "estado": "publicado"
+ },
+ "reel-prueba-ia-18-dic-2100": {
+  "fecha": "2026-12-18T21:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-18T21:04-03:00",
+  "media_id": "18443425999177514",
+  "estado": "publicado"
  }
 }
