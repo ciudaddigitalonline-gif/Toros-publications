@@ -1050,5 +1050,19 @@
   "cuando": "2026-12-19T20:18-03:00",
   "media_id": "18029330984943491",
   "estado": "publicado"
+ },
+ "story-12-19-2100": {
+  "fecha": "2026-12-19T21:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-19T21:04-03:00",
+  "media_id": "17926328262459132",
+  "estado": "publicado"
+ },
+ "reel-prueba-ia-19-dic-2100": {
+  "fecha": "2026-12-19T21:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-19T21:04-03:00",
+  "media_id": "17883742713562666",
+  "estado": "publicado"
  }
 }
