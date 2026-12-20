@@ -1085,5 +1085,19 @@
   "cuando": "2026-12-20T18:03-03:00",
   "media_id": "18101452478484910",
   "estado": "publicado"
+ },
+ "story-12-20-1930": {
+  "fecha": "2026-12-20T20:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-20T20:18-03:00",
+  "media_id": "18135358147840266",
+  "estado": "publicado"
+ },
+ "extra-2015-20-12": {
+  "fecha": "2026-12-20T20:15",
+  "tipo": "STORY",
+  "cuando": "2026-12-20T20:18-03:00",
+  "media_id": "17924879070460302",
+  "estado": "publicado"
  }
 }
