@@ -1106,5 +1106,26 @@
   "cuando": "2026-12-20T20:34-03:00",
   "media_id": "18432602173152222",
   "estado": "publicado"
+ },
+ "story-12-20-2100": {
+  "fecha": "2026-12-20T21:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-20T21:04-03:00",
+  "media_id": "18043467596898747",
+  "estado": "publicado"
+ },
+ "story-cerrado-21-27-dic": {
+  "fecha": "2026-12-20T21:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-20T21:04-03:00",
+  "media_id": "18043481387908044",
+  "estado": "publicado"
+ },
+ "reel-prueba-ia-20-dic-2100": {
+  "fecha": "2026-12-20T21:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-20T21:04-03:00",
+  "media_id": "18152482582569717",
+  "estado": "publicado"
  }
 }
