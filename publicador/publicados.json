@@ -1138,7 +1138,8 @@
  "reel-prueba-ia-21-dic-1300": {
   "fecha": "2026-12-21T13:00",
   "tipo": "REEL",
-  "cuando": "2026-12-21T18:12-03:00",
-  "estado": "vencido"
+  "cuando": "2026-12-21T18:13-03:00",
+  "media_id": "18060691346813117",
+  "estado": "publicado"
  }
 }
