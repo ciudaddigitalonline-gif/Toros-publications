@@ -42,5 +42,53 @@
    "fuente": "metricool (13/12)"
   },
   "_nota": "Primera foto. Las cuentas de la competencia se tomaron del buscador; la comparación empieza el 21/12."
+ },
+ "2026-12-21": {
+  "salvaje.burger": {
+   "seguidores": 43000,
+   "publicaciones": 1012,
+   "fuente": "buscador"
+  },
+  "rustico_bb": {
+   "seguidores": 20698,
+   "publicaciones": 184,
+   "fuente": "buscador"
+  },
+  "cdhbahiablanca": {
+   "seguidores": 13000,
+   "publicaciones": 69,
+   "fuente": "buscador"
+  },
+  "happen_burgerjoint": {
+   "seguidores": 9735,
+   "publicaciones": 348,
+   "fuente": "buscador"
+  },
+  "juicy.sburger": {
+   "seguidores": 5638,
+   "publicaciones": 25,
+   "fuente": "buscador"
+  },
+  "danas.burgers": {
+   "seguidores": 1199,
+   "publicaciones": 8,
+   "fuente": "buscador"
+  },
+  "austinsdiner": {
+   "seguidores": 8578,
+   "publicaciones": 314,
+   "fuente": "buscador"
+  },
+  "madd.burgers": {
+   "seguidores": 21000,
+   "publicaciones": 116,
+   "fuente": "buscador"
+  },
+  "toros.smash": {
+   "seguidores": 790,
+   "publicaciones": null,
+   "fuente": "metricool (18/12)"
+  },
+  "_nota": "El buscador devolvió las mismas cifras que el 14/12 (índice atrasado), así que el crecimiento de la competencia da 0 y no es real. grasa___ no apareció. austinsdiner y madd.burgers: primera medición. API oficial: sigue el error #10."
  }
 }
