@@ -1,6 +1,6 @@
-# Referentes de Instagram, 2026-12-14
+# Referentes de Instagram, 2026-12-21
 
-Comparado con: sin foto anterior (primera medición)
+Comparado con: 2026-12-14
 
 | Cuenta | Grupo | Seguidores | Cambio | Por día | Posts/sem | % reels | Interacción media | ER % | Horas |
 |---|---|---|---|---|---|---|---|---|---|
