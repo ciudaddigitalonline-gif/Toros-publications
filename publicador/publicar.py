@@ -151,7 +151,22 @@ def crear_contenedor(ig_id, item):
         datos["image_url"] = url
     if item["tipo"] != "STORY" and item.get("caption"):
         datos["caption"] = item["caption"]
+    if es_ia(item):
+        # Etiqueta "Información de IA" de Instagram (parámetro is_ai_generated, desde 6/2026).
+        datos["is_ai_generated"] = "true"
+        try:
+            return pedir("POST", f"{ig_id}/media", datos)["id"]
+        except ErrorApi as e:
+            if "is_ai_generated" not in str(e) and "nvalid parameter" not in str(e):
+                raise
+            print(f"  aviso: Instagram rechazó la etiqueta de IA ({e}); se publica sin ella")
+            del datos["is_ai_generated"]
     return pedir("POST", f"{ig_id}/media", datos)["id"]
+
+
+def es_ia(item):
+    # Videos hechos con IA a partir de foto real: lo marca el campo "ia" o la línea del caption.
+    return bool(item.get("ia")) or "Video hecho con IA" in (item.get("caption") or "")
 
 
 def esperar_listo(contenedor, minutos):
