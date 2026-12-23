@@ -97,6 +97,7 @@
 | reel-prueba-ia-25-dic-1300 (Reel de prueba) | 90 |
 | reel-prueba-ia-26-dic-1300 (Reel de prueba) | 105 |
 | reel-prueba-ia-27-dic-1300 (Reel de prueba) | 115 |
+| reel-manana-cosa-de-locos-27-dic | 25 |
 
 
 ## Versiones aceleradas para TikTok (5/12/2026)
