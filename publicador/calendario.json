@@ -1503,7 +1503,7 @@
   "archivo": "reel-prueba-vuelta-26-dic.mp4",
   "via": "publicador",
   "caption": "Esta semana descansamos 🎄 Volvemos el lunes 28 a las 20:00 con promos exclusivas para seguidores.\nA la vuelta se viene UNA COSA DE LOCOS 🤯 Esperá la sorpresa del lanzamiento.\nSeguinos 👉 @toros.smash para enterarte primero.\nSmash burgers en Bahía Blanca · pedidos por PedidosYa 📲\n¿Cuál pedís el 28? 👇\n\n#bahiablanca #smashburger #hamburguesasbahiablanca #delivery\n\n🎬 Video hecho con IA a partir de foto real de nuestra burger.\n🎵 \"Acid Jazz Restaurant\" Alex Morgan (Free Music Archive) · CC BY 4.0",
-  "nota": "Semana cerrada: reel de prueba para sumar seguidores. Burger sugerida alemana. Gancho: Contá los días / hasta el 28. Acid Jazz desde 102. PENDIENTE de generar (tarea diaria): usar el clip del día (A o B). Al final sumar la placa misterio de 2,6 s (story-cosa-de-locos del día, ver CLAUDE.md)."
+  "nota": "Semana cerrada: reel de prueba para sumar seguidores. Gancho: Contá los días / hasta el 28. Acid Jazz desde 102. Generado 24/12: Criolla entera, cámara acercándose y salsa cayendo por el costado (reel A, clip 3,5 s); la Alemana se descartó porque se podía confundir con el lanzamiento. Al final sumar la placa misterio de 2,6 s (story-cosa-de-locos del día, ver CLAUDE.md)."
  },
  {
   "id": "reel-prueba-vuelta-27-dic",
@@ -1613,7 +1613,7 @@
   "archivo": "reel-prueba-ia-27-dic-1300.mp4",
   "via": "publicador",
   "caption": "Esta semana descansamos 🎄 Volvemos el lunes 28 a las 20:00 con promos exclusivas para seguidores.\nA la vuelta se viene UNA COSA DE LOCOS 🤯 Esperá la sorpresa del lanzamiento.\nSeguinos 👉 @toros.smash para enterarte primero.\nSmash burgers en Bahía Blanca · pedidos por PedidosYa 📲\n¿Cuál pedís mañana? 👇\n\n#bahiablanca #smashburger #hamburguesasbahiablanca #delivery\n\n🎬 Video hecho con IA a partir de foto real de nuestra burger.\n🎵 \"Acid Jazz Restaurant\" Alex Morgan (Free Music Archive) · CC BY 4.0",
-  "nota": "PENDIENTE de generar (tarea diaria). Gancho: Último domingo / sin smash. Cierre: cierre. Acid Jazz desde 115. Clip: el generado el día anterior (reel A, o B con variante_b.sh si ya se usó). Al final sumar la placa misterio de 2,6 s (story-cosa-de-locos del día, ver CLAUDE.md)."
+  "nota": "Generado 24/12: Criolla entera, primer plano del queso cayendo (variante B del clip del 24). Gancho: Último domingo / sin smash. Cierre: cierre. Acid Jazz desde 115. Clip: el generado el día anterior (reel A, o B con variante_b.sh si ya se usó). Al final sumar la placa misterio de 2,6 s (story-cosa-de-locos del día, ver CLAUDE.md)."
  },
 {"id": "story-cosa-de-locos-22-dic", "fecha": "2026-12-22T20:00", "tipo": "STORY", "archivo": "story-cosa-de-locos-22-dic-1080x1920.jpg", "via": "publicador", "nota": "Semana cerrada: teaser del lanzamiento 'Una cosa de locos' (pedido del usuario 21/12). Sin detalles de la promo."},
 {"id": "story-cosa-de-locos-23-dic", "fecha": "2026-12-23T13:00", "tipo": "STORY", "archivo": "story-cosa-de-locos-23-dic-1080x1920.jpg", "via": "publicador", "nota": "Semana cerrada: teaser del lanzamiento 'Una cosa de locos' (pedido del usuario 21/12). Sin detalles de la promo."},
