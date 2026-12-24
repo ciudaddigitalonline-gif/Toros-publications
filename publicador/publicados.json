@@ -1194,7 +1194,8 @@
  "reel-prueba-ia-24-dic-1300": {
   "fecha": "2026-12-24T13:00",
   "tipo": "REEL",
-  "cuando": "2026-12-24T16:37-03:00",
-  "estado": "vencido"
+  "cuando": "2026-12-24T16:39-03:00",
+  "media_id": "18015304487990716",
+  "estado": "publicado"
  }
 }
