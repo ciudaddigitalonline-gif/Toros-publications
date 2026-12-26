@@ -1225,5 +1225,12 @@
   "cuando": "2026-12-25T20:19-03:00",
   "media_id": "17910402846387425",
   "estado": "publicado"
+ },
+ "reel-prueba-vuelta-25-dic": {
+  "fecha": "2026-12-25T21:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-25T21:05-03:00",
+  "media_id": "18117260867243260",
+  "estado": "publicado"
  }
 }
