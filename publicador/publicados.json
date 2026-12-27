@@ -1253,5 +1253,12 @@
   "cuando": "2026-12-26T21:04-03:00",
   "media_id": "17964541611321016",
   "estado": "publicado"
+ },
+ "reel-prueba-ia-27-dic-1300": {
+  "fecha": "2026-12-27T13:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-27T13:04-03:00",
+  "media_id": "18119325191208094",
+  "estado": "publicado"
  }
 }
