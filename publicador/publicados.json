@@ -1288,5 +1288,12 @@
   "cuando": "2026-12-28T19:35-03:00",
   "media_id": "18100119110176952",
   "estado": "publicado"
+ },
+ "story-abrimos-28-dic": {
+  "fecha": "2026-12-28T20:00",
+  "tipo": "STORY",
+  "cuando": "2026-12-28T20:19-03:00",
+  "media_id": "17951843535085865",
+  "estado": "publicado"
  }
 }
