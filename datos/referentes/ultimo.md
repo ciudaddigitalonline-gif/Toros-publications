@@ -1,6 +1,6 @@
-# Referentes de Instagram, 2026-12-21
+# Referentes de Instagram, 2026-12-28
 
-Comparado con: 2026-12-14
+Comparado con: 2026-12-21
 
 | Cuenta | Grupo | Seguidores | Cambio | Por día | Posts/sem | % reels | Interacción media | ER % | Horas |
 |---|---|---|---|---|---|---|---|---|---|
@@ -19,3 +19,4 @@ Comparado con: 2026-12-14
 - @danas.burgers
 - @grasa___
 - @austinsdiner
+- @madd.burgers
