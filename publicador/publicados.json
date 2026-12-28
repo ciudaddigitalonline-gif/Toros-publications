@@ -1267,5 +1267,12 @@
   "cuando": "2026-12-27T20:19-03:00",
   "media_id": "18061464641816284",
   "estado": "publicado"
+ },
+ "reel-prueba-vuelta-27-dic": {
+  "fecha": "2026-12-27T21:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-27T21:05-03:00",
+  "media_id": "17995202457093778",
+  "estado": "publicado"
  }
 }
