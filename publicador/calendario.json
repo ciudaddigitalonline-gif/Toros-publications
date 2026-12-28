@@ -1620,5 +1620,15 @@
 {"id": "story-cosa-de-locos-24-dic", "fecha": "2026-12-24T18:00", "tipo": "STORY", "archivo": "story-cosa-de-locos-24-dic-1080x1920.jpg", "via": "publicador", "nota": "Semana cerrada: teaser del lanzamiento 'Una cosa de locos' (pedido del usuario 21/12). Sin detalles de la promo."},
 {"id": "story-cosa-de-locos-25-dic", "fecha": "2026-12-25T20:15", "tipo": "STORY", "archivo": "story-cosa-de-locos-25-dic-1080x1920.jpg", "via": "publicador", "nota": "Semana cerrada: teaser del lanzamiento 'Una cosa de locos' (pedido del usuario 21/12). Sin detalles de la promo."},
 {"id": "story-cosa-de-locos-26-dic", "fecha": "2026-12-26T13:00", "tipo": "STORY", "archivo": "story-cosa-de-locos-26-dic-1080x1920.jpg", "via": "publicador", "nota": "Semana cerrada: teaser del lanzamiento 'Una cosa de locos' (pedido del usuario 21/12). Sin detalles de la promo."},
-{"id": "story-cosa-de-locos-27-dic", "fecha": "2026-12-27T20:00", "tipo": "STORY", "archivo": "story-cosa-de-locos-27-dic-1080x1920.jpg", "via": "publicador", "nota": "Semana cerrada: teaser del lanzamiento 'Una cosa de locos' (pedido del usuario 21/12). Sin detalles de la promo."}
+{"id": "story-cosa-de-locos-27-dic", "fecha": "2026-12-27T20:00", "tipo": "STORY", "archivo": "story-cosa-de-locos-27-dic-1080x1920.jpg", "via": "publicador", "nota": "Semana cerrada: teaser del lanzamiento 'Una cosa de locos' (pedido del usuario 21/12). Sin detalles de la promo."},
+ {
+  "id": "reel-lanzamiento-cosa-de-locos-28-dic",
+  "fecha": "2026-12-28T19:00",
+  "tipo": "REEL",
+  "archivo": "reel-lanzamiento-cosa-de-locos-28-dic.mp4",
+  "via": "publicador",
+  "ia": true,
+  "caption": "¡LLEGÓ LA COSA DE LOCOS! 🤯🔥\nLa sorpresa que te veníamos anunciando ya está acá: triple medallón smash, jugosa y bien cargada.\nHoy volvemos 💥 Abrimos 20:00 · pedila por PedidosYa 📲\nComentá 🔥 si la vas a probar 👇\n\n#bahiablanca #smashburger #hamburguesasbahiablanca #lacosadelocos #torossmashburgers\n\n🎬 Video hecho con IA a partir de foto real de nuestra burger.\n🎵 \"Acid Jazz Restaurant\" Alex Morgan (Free Music Archive) · CC BY 4.0",
+  "nota": "Lanzamiento aprobado por el usuario 28/12. Foto real fotos/cosa-de-locos.jpg animada con Wan 2.2 (3,5 s, burger entera, goteo y vapor). Intro silueta misterio + revelación 'LA COSA DE LOCOS · YA LLEGÓ' + firma. Acid Jazz desde 73.75 (batería, bajo y vientos). Ingredientes pendientes de la lista del usuario."
+ }
 ]
