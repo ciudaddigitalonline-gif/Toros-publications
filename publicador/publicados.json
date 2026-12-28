@@ -1274,5 +1274,19 @@
   "cuando": "2026-12-27T21:05-03:00",
   "media_id": "17995202457093778",
   "estado": "publicado"
+ },
+ "reel-lanzamiento-cosa-de-locos-28-dic": {
+  "fecha": "2026-12-28T19:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-28T19:35-03:00",
+  "media_id": "17992603586889183",
+  "estado": "publicado"
+ },
+ "story-cosa-de-locos-28-dic": {
+  "fecha": "2026-12-28T19:30",
+  "tipo": "STORY",
+  "cuando": "2026-12-28T19:35-03:00",
+  "media_id": "18100119110176952",
+  "estado": "publicado"
  }
 }
