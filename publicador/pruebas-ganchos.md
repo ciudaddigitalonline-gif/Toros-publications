@@ -47,3 +47,11 @@ Video IA desde foto real, cierre "Esta semana descansamos · Volvemos el 28 · S
 | 25/12 | reel-prueba-vuelta-25-dic | classic | Feliz Navidad 🎄 volvemos el 28 | | | | | |
 | 26/12 | reel-prueba-vuelta-26-dic | alemana | Contá los días hasta el 28 | | | | | |
 | 27/12 | reel-prueba-vuelta-27-dic | criolla | Mañana volvemos. ¿Cuál pedís primero? | | | | | |
+
+## Prueba #5 (29–30/12): ganchos local y advertencia con La Cosa de Locos
+Foto real `fotos/cosa-de-locos.jpg` + toma Wan 2.2 del lanzamiento, 6,5 s, Funky Chunk. 13:00, reel de prueba.
+
+| Fecha | id | Tipo de gancho | Texto del gancho | Alcance | Reprod. | Retención | Seguidores del día | Veredicto |
+|---|---|---|---|---|---|---|---|---|
+| 29/12 | reel-prueba-bahia-locos-29-dic | Local / Bahía | Si sos de Bahía, esto es de locos | | | | | |
+| 30/12 | reel-prueba-no-para-cualquiera-30-dic | Desafío / advertencia | Avisamos: no es para cualquiera | | | | | |
