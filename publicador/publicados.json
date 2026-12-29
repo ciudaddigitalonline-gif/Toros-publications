@@ -1302,5 +1302,12 @@
   "cuando": "2026-12-28T21:06-03:00",
   "media_id": "18118967216234878",
   "estado": "publicado"
+ },
+ "reel-prueba-bahia-locos-29-dic": {
+  "fecha": "2026-12-29T13:00",
+  "tipo": "REEL",
+  "cuando": "2026-12-29T13:03-03:00",
+  "media_id": "18108566060042129",
+  "estado": "publicado"
  }
 }
