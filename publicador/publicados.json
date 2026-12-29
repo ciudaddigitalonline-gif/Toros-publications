@@ -1295,5 +1295,12 @@
   "cuando": "2026-12-28T20:19-03:00",
   "media_id": "17951843535085865",
   "estado": "publicado"
+ },
+ "story-sorteo-28-dic": {
+  "fecha": "2026-12-28T21:05",
+  "tipo": "STORY",
+  "cuando": "2026-12-28T21:06-03:00",
+  "media_id": "18118967216234878",
+  "estado": "publicado"
  }
 }
