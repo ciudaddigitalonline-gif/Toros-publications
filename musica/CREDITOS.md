@@ -59,6 +59,8 @@
 | reel-miercoles-23-dic → reel-mexicana-23-dic | 140.0 |
 | reel-viernes-25-dic | 205.0 |
 | reel-domingo-27-dic → reel-volvimos-27-dic | 222.0 |
+| reel-prueba-bahia-locos-29-dic (Reel de prueba) | 100.0 |
+| reel-prueba-no-para-cualquiera-30-dic (Reel de prueba) | 130.0 |
 
 ## Acid Jazz Restaurant (Heavy Groove) (`acid-jazz-restaurant.mp3`)
 - Autor: Alex Morgan (álbum "Jazz Cafe Coffee Shop Vol. 1")
