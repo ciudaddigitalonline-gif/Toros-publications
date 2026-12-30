@@ -22,6 +22,7 @@
 ## Cierre 30/12/2026 al 1/1/2027
 - Pedido del usuario (29/12): el local cierra miércoles 30, jueves 31 y viernes 1/1 y reabre el sábado 2/1. Esos días no se publica nada en ninguna herramienta (publicador, Buffer ni Metricool/TikTok).
 - Lo que estaba programado para el 30/12 quedó en `publicador/pausado-30-dic-1-ene.json` y el TikTok del 30/12 en borrador de Metricool. Reprogramar solo con OK del usuario (el reel de la presentadora dice "hoy 30% OFF").
+- Única excepción aprobada: la story `story-volvemos-sabado-2` (regreso postergado al sábado 2 + feliz año nuevo), mié 30 13:00 y jue 31 20:00 por el publicador.
 
 ## Decisiones del 23/12/2026 (chat de estrategia)
 Mandan sobre lo anterior si algo choca.
