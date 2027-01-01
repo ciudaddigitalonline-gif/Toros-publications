@@ -61,6 +61,7 @@
 | reel-domingo-27-dic → reel-volvimos-27-dic | 222.0 |
 | reel-prueba-bahia-locos-29-dic (Reel de prueba) | 100.0 |
 | reel-prueba-no-para-cualquiera-30-dic (Reel de prueba) | 130.0 |
+| reel-arranca-la-semana-4-ene | 150.0 |
 
 ## Acid Jazz Restaurant (Heavy Groove) (`acid-jazz-restaurant.mp3`)
 - Autor: Alex Morgan (álbum "Jazz Cafe Coffee Shop Vol. 1")
@@ -102,6 +103,7 @@
 | reel-manana-cosa-de-locos-27-dic | 25 |
 | reel-lanzamiento-cosa-de-locos-28-dic (lanzamiento) | 73.75 |
 | reel-persona-ia-30-dic (presentadora IA, música bajita bajo la voz) | 152 |
+| reel-domingo-cosa-de-locos-3-ene | 40 |
 
 
 ## Versiones aceleradas para TikTok (5/12/2026)
